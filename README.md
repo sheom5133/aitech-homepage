@@ -1,0 +1,53 @@
+# AITECH — 엄순현 · 에이아이테크(AITECH) 글로벌 홈페이지
+
+엄순현(AITECH 대표 · AI융합 교수 · 컨설턴트 · 작가)의 강연 · 자문 · 협업 문의를 위한 공식 글로벌 홈페이지입니다.
+GitHub Pages로 무료 호스팅되며, 단일 HTML 파일(`index.html`)로 완전히 자립적으로 동작합니다(외부 폰트·스크립트·이미지 의존성 없음).
+
+## 라이브 주소
+
+- **홈페이지:** https://sheom5133.github.io/aitech-homepage/
+- **저장소:** https://github.com/sheom5133/aitech-homepage
+
+## 파일 구성
+
+| 파일 | 설명 |
+|---|---|
+| `index.html` | 홈페이지 본문 (KO/EN 한영 전환 · 반응형 · 접근성 대응, 단일 파일) |
+| `.nojekyll` | GitHub Pages에서 Jekyll 처리 없이 정적 파일을 그대로 서빙 |
+| `README.md` | 이 문서 |
+
+## 구성 (스크롤 순서)
+
+1. **Hero** — 엄순현 / EOM SOON HYUN, 소개 문구, 강연·자문 문의 버튼
+2. **핵심 숫자 · 자격** (`#about`)
+3. **대표 강연 · 워크숍 주제** (`#topics`)
+4. **함께해 온 기관** (`#orgs`)
+5. **글로벌 학습 · 협력** (`#global`) — Johns Hopkins University, LSE 국제 자격 과정(수료 사실만 텍스트로 표기)
+6. **책과 인사이트** (`#book`)
+7. **강연 · 자문 · 협업 문의** (`#contact`) — 문의 문구 원클릭 복사
+
+## KO / EN 전환
+
+상단 `KO | EN` 토글을 누르면 전체 문구가 전환됩니다. 번역 문구는 `index.html` 안의
+`<script type="application/json" id="i18n-data">` 의 `ko` / `en` 키에 모여 있습니다.
+
+## 수정 · 재배포
+
+`index.html`을 고친 뒤 `main` 브랜치에 커밋·푸시하면 GitHub Pages가 자동으로 다시 빌드합니다.
+
+```bash
+git add index.html
+git commit -m "Update homepage content"
+git push origin main
+```
+
+## 사용자 도메인 연결 (나중에)
+
+현재는 기본 GitHub Pages 주소(`https://sheom5133.github.io/aitech-homepage/`)로 서비스합니다.
+나중에 도메인(예: `aibuckingham.com`)을 구매해 연결할 때는:
+
+1. 저장소 루트에 도메인 이름을 적은 `CNAME` 파일 추가 (예: `aibuckingham.com`)
+2. 도메인 DNS에서 apex(`@`)는 GitHub Pages A 레코드(`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`)로, `www`는 `sheom5133.github.io`로 CNAME 연결
+3. GitHub 저장소 **Settings → Pages → Custom domain** 에서 도메인을 입력하고 **Enforce HTTPS** 활성화
+
+> 참고: 기존 명함 QR의 인물정보 페이지(`sheom5133/eom-profile`)는 별도 저장소로 그대로 유지됩니다.
