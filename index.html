@@ -262,13 +262,13 @@
   .pain-card{position:relative;display:flex;flex-direction:column;padding:30px 30px 28px;background:linear-gradient(180deg,#fff 0%,#F7FAFE 100%);border:1px solid var(--line);border-radius:20px;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
   .pain-card:hover{transform:translateY(-4px);border-color:#BCD0F4;box-shadow:0 30px 56px -36px rgba(29,86,200,.45)}
   .pain-mark{display:block;height:30px;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif KR",serif;font-size:64px;line-height:.86;color:var(--royal);opacity:.26;user-select:none}
-  .pain-quote{flex:1;margin-top:10px;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif KR",serif;font-size:19px;font-style:italic;line-height:1.52;color:#1F2F4A;word-break:keep-all}
+  .pain-quote{margin-top:10px;min-height:3.04em;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif KR",serif;font-size:19px;font-style:italic;line-height:1.52;color:#1F2F4A;word-break:keep-all}
   .pain-divider{height:1px;margin:24px 0 18px;background:linear-gradient(90deg,var(--royal),rgba(41,163,225,.1));opacity:.4}
   .pain-label{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
   .pain-label::before{content:"";flex:none;width:14px;height:2px;border-radius:1px;background:var(--sky)}
   .pain-title{margin-top:10px;min-height:2.6em;font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--ink);word-break:keep-all}
   .pain-arrow{margin-right:8px;color:var(--royal);font-weight:800}
-  .pain-desc{margin-top:10px;font-size:15px;line-height:1.66;color:var(--muted);word-break:keep-all}
+  .pain-desc{flex:1;margin-top:10px;font-size:15px;line-height:1.66;color:var(--muted);word-break:keep-all}
 
   .symptoms{margin-top:46px}
   .symptoms-label{display:flex;align-items:center;justify-content:center;gap:9px;margin-bottom:14px;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#6B7C96}
@@ -404,6 +404,7 @@
     .pain-grid,.svc-grid{gap:14px;margin-top:34px}
     .pain-card{padding:24px 20px 22px}
     .pain-quote{font-size:17px}
+    .pain-quote,.pain-title{min-height:0}
     .gov-grid{gap:14px;margin-top:32px}
     .gov-pillar{padding:24px 20px 22px}
     .svc-card{padding:26px 20px 24px}
