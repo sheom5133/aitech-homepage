@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EOM SOON HYUN · AITECH | Strategist &amp; Educator Turning AI into Real-World Outcomes</title>
-<meta name="description" content="EOM SOON HYUN, CEO of AITECH — AI convergence professor, consultant, and author. Keynotes and advisory on enterprise-wide AX, PropTech AI, healthcare AI, AI assistants, and vibe coding.">
+<title>AITECH | AI · DATA · AX — AI Belongs to Buckingham</title>
+<meta name="description" content="AITECH turns AI ambition into real-world execution — AX strategy &amp; advisory, executive &amp; enterprise AI education, AI agents &amp; vibe coding, and applied AI R&amp;D &amp; prototyping.">
 <meta name="theme-color" content="#1D56C8">
 <link rel="preload" as="image" href="buckingham-bg.jpg">
 <link rel="preload" as="image" href="ax-rd-collage.jpg">
-<meta property="og:title" content="EOM SOON HYUN · AITECH — Executive Speaker &amp; Author">
-<meta property="og:description" content="EOM SOON HYUN, CEO of AITECH — AI convergence professor, consultant, and author. Global keynotes and advisory on enterprise-wide AX, healthcare AI, and AI convergence research.">
+<meta property="og:title" content="AITECH | AI · DATA · AX — AI Belongs to Buckingham">
+<meta property="og:description" content="We turn AI ambition into real-world execution — AX strategy &amp; advisory, executive AI education, AI agents &amp; vibe coding, and applied AI R&amp;D &amp; prototyping.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D56C8'/%3E%3Cpath d='M18 46 L32 16 L46 46 M24 36 H40' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -75,22 +75,32 @@
   /* ---------- Hero ---------- */
   .hero{position:relative;overflow:hidden;background:#F8F7F2}
   .hero::before{content:"";position:absolute;inset:0;background:url("buckingham-bg.jpg") center 40%/cover no-repeat}
-  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(250,249,245,.93) 0%,rgba(250,249,245,.84) 34%,rgba(244,248,255,.56) 64%,rgba(240,246,255,.44) 100%),linear-gradient(180deg,rgba(252,252,250,.4) 0%,rgba(252,252,250,0) 26%,rgba(255,255,255,.9) 93%,#fff 100%)}
-  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(390px,.94fr);align-items:center;gap:60px;padding:92px 0 104px}
-  .eyebrow-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 13px;border:1px solid #CFE0FA;border-radius:999px;background:#F1F6FF;color:var(--royal-dark);font-size:13.5px;font-weight:700;line-height:1.4}
-  .eyebrow-pill::before{content:"";flex:none;width:14px;height:3px;border-radius:2px;background:var(--royal)}
-  .hero-name{margin-top:26px;font-size:clamp(56px,8.2vw,104px);font-weight:800;letter-spacing:-.045em;line-height:1.02;color:var(--ink)}
-  .hero-roman{display:inline-block;position:relative;margin-top:18px;padding-bottom:12px;font-size:15px;font-weight:700;letter-spacing:.3em;color:var(--royal)}
-  .hero-roman::after{content:"";position:absolute;left:0;bottom:0;width:58px;height:4px;border-radius:2px;background:var(--royal)}
-  html[lang="en"] .hero-name{font-size:clamp(38px,4.6vw,64px);letter-spacing:-.03em;line-height:1.06;word-break:keep-all}
-  .hero-headline{margin-top:24px;font-size:clamp(23px,2.5vw,31px);font-weight:800;letter-spacing:-.03em;line-height:1.32;word-break:keep-all}
-  .hero-headline .hl{color:var(--royal)}
-  .hero-sub{margin-top:14px;font-size:17.5px;font-weight:600;color:#3A4A63}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(250,249,245,.95) 0%,rgba(250,249,245,.88) 36%,rgba(244,248,255,.62) 66%,rgba(240,246,255,.46) 100%),linear-gradient(180deg,rgba(252,252,250,.4) 0%,rgba(252,252,250,0) 26%,rgba(255,255,255,.9) 93%,#fff 100%)}
+  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:56px;padding:74px 0 88px}
+  .hero-copy{grid-column:2;grid-row:1;min-width:0}
+  .eyebrow-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 13px;border:1px solid #CFE0FA;border-radius:999px;background:#F1F6FF;color:var(--royal-dark);font-size:13.5px;font-weight:800;letter-spacing:.06em;line-height:1.4}
+  .eyebrow-pill::before{content:"";flex:none;width:16px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--royal),var(--sky))}
+  .hero-name{margin-top:20px;font-size:clamp(56px,6.4vw,92px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+  .hero-name .hn-ko{display:none}
+  html[lang="ko"] .hero-name .hn-en{display:none}
+  html[lang="ko"] .hero-name .hn-ko{display:inline}
+  html[lang="ko"] .hero-name{font-size:clamp(44px,5.4vw,74px);letter-spacing:-.045em;line-height:1.04}
+  .hero-rule{width:64px;height:4px;margin-top:16px;border-radius:2px;background:linear-gradient(90deg,var(--royal),var(--sky))}
+  .hero-headline{margin-top:20px;font-size:clamp(23px,2.4vw,31px);font-weight:800;letter-spacing:-.03em;line-height:1.32;word-break:keep-all}
+  .hero-headline .hl{color:var(--royal);background:linear-gradient(180deg,transparent 68%,rgba(41,163,225,.24) 0);padding:0 2px}
+  .cap-list{display:grid;gap:10px;margin-top:26px}
+  .cap{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;align-items:start;padding:12px 18px 12px 20px;border:1px solid rgba(255,255,255,.95);border-radius:14px;background:linear-gradient(90deg,rgba(255,255,255,.88),rgba(255,255,255,.6));box-shadow:0 14px 30px -24px rgba(13,27,54,.45),inset 0 1px 0 #fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .cap::before{content:"";position:absolute;top:12px;bottom:12px;left:0;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,var(--royal),var(--sky))}
+  .cap-icon{display:grid;place-items:center;width:42px;height:42px;border:1px solid #CFE0FA;border-radius:12px;background:linear-gradient(150deg,#E3EEFF,#fff);color:var(--royal)}
+  .cap-icon svg{width:21px;height:21px}
+  .cap-title{font-size:16.5px;font-weight:800;letter-spacing:-.015em;line-height:1.35;color:var(--ink)}
+  .cap-desc{margin-top:2px;font-size:14.5px;font-weight:500;line-height:1.5;color:#3A4A63;word-break:keep-all}
+  .cap-hl{font-weight:800;color:var(--royal);background:linear-gradient(180deg,transparent 64%,rgba(41,163,225,.22) 0);padding:0 1px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 
   /* Executive ID card */
   /* Buckingham back-card promises — glassmorphic editorial panel */
-  .promises{position:relative;width:100%;max-width:470px;margin-left:auto;padding:28px 30px 24px;border:1px solid rgba(255,255,255,.9);border-radius:24px;background:linear-gradient(155deg,rgba(255,255,255,.8) 0%,rgba(255,255,255,.52) 55%,rgba(238,245,255,.4) 100%);box-shadow:0 36px 80px -38px rgba(13,27,54,.5),0 2px 10px rgba(13,27,54,.06),inset 0 1px 0 rgba(255,255,255,.95);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%)}
+  .promises{grid-column:1;grid-row:1;position:relative;width:100%;max-width:440px;margin-left:0;padding:28px 30px 24px;border:1px solid rgba(255,255,255,.9);border-radius:24px;background:linear-gradient(155deg,rgba(255,255,255,.8) 0%,rgba(255,255,255,.52) 55%,rgba(238,245,255,.4) 100%);box-shadow:0 36px 80px -38px rgba(13,27,54,.5),0 2px 10px rgba(13,27,54,.06),inset 0 1px 0 rgba(255,255,255,.95);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%)}
   .promises::before{content:"";position:absolute;top:0;left:28px;right:28px;height:1px;background:linear-gradient(90deg,transparent,rgba(29,86,200,.5),transparent)}
   .promises-kicker{display:flex;align-items:center;gap:9px;font-size:10px;font-weight:800;letter-spacing:.18em;line-height:1.5;color:var(--royal-dark)}
   .promises-kicker::before{content:"";flex:none;width:16px;height:2px;border-radius:1px;background:var(--royal)}
@@ -274,7 +284,8 @@
   /* ---------- Responsive ---------- */
   @media (max-width:1080px){
     .hero-inner{grid-template-columns:1fr;gap:40px;padding:56px 0 64px}
-    .promises{margin-left:0;max-width:560px}
+    .hero-copy{grid-column:auto;grid-row:auto}
+    .promises{grid-column:auto;grid-row:auto;margin-left:0;max-width:560px}
     .book-card{grid-template-columns:1fr;gap:32px;padding:40px}
     .contact-card{grid-template-columns:1fr;gap:32px;padding:32px}
   }
@@ -301,6 +312,15 @@
   }
   @media (max-width:640px){
     .hero-inner{padding:36px 0 48px}
+    .hero-name{margin-top:16px}
+    .hero-headline{margin-top:16px}
+    .cap-list{margin-top:20px;gap:8px}
+    .cap{grid-template-columns:36px minmax(0,1fr);gap:11px;padding:11px 13px 11px 15px}
+    .cap-icon{width:36px;height:36px;border-radius:10px}
+    .cap-icon svg{width:18px;height:18px}
+    .cap-title{font-size:15px}
+    .cap-desc{font-size:13.5px}
+    .hero-cta{margin-top:22px}
     .promises{padding:22px 20px 18px;border-radius:20px}
     .promises-kicker{font-size:9px;letter-spacing:.13em}
     .promise{grid-template-columns:26px minmax(0,1fr);gap:10px;padding:11px 0}
@@ -392,19 +412,50 @@
     <div class="container">
       <div class="hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow-pill" data-i18n="hero.eyebrow">AI belongs to Buckingham · AI Convergence, Solved.</p>
-          <h1 class="hero-name" id="hero-name" data-i18n="hero.name">EOM SOON HYUN</h1>
-          <div class="hero-roman" data-i18n="hero.roman">엄순현</div>
+          <p class="eyebrow-pill" data-i18n="hero.eyebrow">AITECH · AI · DATA · AX</p>
+          <h1 class="hero-name" id="hero-name"><span class="hn-en">AITECH</span><span class="hn-ko">에이아이테크</span></h1>
+          <div class="hero-rule" aria-hidden="true"></div>
           <p class="hero-headline">
-            <span data-i18n="hero.headlinePre">A strategist &amp; educator turning AI into </span><span class="hl" data-i18n="hero.headlineHl">real-world outcomes</span><span data-i18n="hero.headlinePost">.</span>
+            <span data-i18n="hero.headlinePre">We turn AI ambition into </span><span class="hl" data-i18n="hero.headlineHl">real-world execution</span><span data-i18n="hero.headlinePost">.</span>
           </p>
-          <p class="hero-sub" data-i18n="hero.subtitle">CEO, AITECH · AI Convergence Professor · Consultant · Author</p>
+
+          <ul class="cap-list" aria-label="AITECH capabilities and roles">
+            <li class="cap">
+              <span class="cap-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></span>
+              <div class="cap-body">
+                <h2 class="cap-title" data-i18n="hero.cap1.title">AX Strategy &amp; Advisory</h2>
+                <p class="cap-desc"><span data-i18n="hero.cap1.pre">From disruption to </span><strong class="cap-hl" data-i18n="hero.cap1.hl">measurable business roadmaps</strong><span data-i18n="hero.cap1.post"> across every industry.</span></p>
+              </div>
+            </li>
+            <li class="cap">
+              <span class="cap-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3.5 3 8.5 3 12 0v-5"/><path d="M22 10v6"/></svg></span>
+              <div class="cap-body">
+                <h2 class="cap-title" data-i18n="hero.cap2.title">Executive &amp; Enterprise AI Education</h2>
+                <p class="cap-desc"><span data-i18n="hero.cap2.pre">Practical programs moving teams from </span><strong class="cap-hl" data-i18n="hero.cap2.hl">curiosity to confident adoption</strong><span data-i18n="hero.cap2.post">.</span></p>
+              </div>
+            </li>
+            <li class="cap">
+              <span class="cap-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/><path d="m14.5 4-5 16"/></svg></span>
+              <div class="cap-body">
+                <h2 class="cap-title" data-i18n="hero.cap3.title">AI Agents &amp; Vibe Coding</h2>
+                <p class="cap-desc"><span data-i18n="hero.cap3.pre">Rapidly building </span><strong class="cap-hl" data-i18n="hero.cap3.hl">AI co-pilots, web apps, and automated workflows</strong><span data-i18n="hero.cap3.post"> tailored to you.</span></p>
+              </div>
+            </li>
+            <li class="cap">
+              <span class="cap-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg></span>
+              <div class="cap-body">
+                <h2 class="cap-title" data-i18n="hero.cap4.title">Applied AI R&amp;D &amp; Prototyping</h2>
+                <p class="cap-desc"><span data-i18n="hero.cap4.pre">From </span><strong class="cap-hl" data-i18n="hero.cap4.hl">convergence research to deployable MVPs</strong><span data-i18n="hero.cap4.post"> in healthcare, PropTech, FinTech &amp; beyond.</span></p>
+              </div>
+            </li>
+          </ul>
+
           <div class="hero-cta">
             <a class="btn btn-primary" href="#contact">
-              <span data-i18n="hero.cta1">Request a Keynote or Advisory</span>
+              <span data-i18n="hero.cta1">Partner with AITECH</span>
               <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <a class="btn btn-outline" href="#topics" data-i18n="hero.cta2">Explore Keynote Topics</a>
+            <a class="btn btn-outline" href="#research" data-i18n="hero.cta2">Explore AI Lab</a>
           </div>
         </div>
 
@@ -910,7 +961,7 @@ Thank you.</pre>
   <div class="container footer-inner">
     <div class="footer-left">
       <span class="footer-brand"><span class="footer-dash" aria-hidden="true"></span><strong>AITECH</strong></span>
-      <span class="footer-copy">© 2026 AITECH · EOM SOON HYUN</span>
+      <span class="footer-copy">© 2026 AITECH</span>
       <span class="footer-address" data-i18n="foot.address">5-14 Olympic-ro 34-gil, Songpa-gu, Seoul, Republic of Korea</span>
     </div>
     <div class="footer-links">
@@ -927,8 +978,8 @@ Thank you.</pre>
 <script type="application/json" id="i18n-data">
 {
   "ko": {
-    "meta.title": "엄순현 · 에이아이테크(AITECH) | AI를 현장 성과로 바꾸는 전략가 · 교육자",
-    "meta.desc": "에이아이테크(AITECH) 대표 엄순현 — AI융합 교수 · 컨설턴트 · 작가. 전 산업 AX 전략, K-풍수·프롭테크 AI, 의료·헬스케어 AI, AI 비서·바이브코딩 강연 및 자문.",
+    "meta.title": "에이아이테크(AITECH) | AI · DATA · AX — AI Belongs to Buckingham",
+    "meta.desc": "에이아이테크(AITECH) — AI의 가능성을 현장의 확실한 성과로. AX 전략·자문, 임원·기업 AI 교육, AI 에이전트·바이브코딩, 응용 AI R&D·프로토타입.",
     "brand.aria": "AITECH 처음으로",
     "nav.aria": "주요 메뉴",
     "lang.aria": "언어 선택",
@@ -940,15 +991,28 @@ Thank you.</pre>
     "nav.contact": "문의",
     "nav.cta": "강연·자문 문의",
     "nav.ctaShort": "문의",
-    "hero.eyebrow": "AI는 버킹엄에게 · AI Convergence, Solved.",
-    "hero.name": "엄순현",
-    "hero.roman": "EOM SOON HYUN",
-    "hero.headlinePre": "AI를 ",
-    "hero.headlineHl": "현장 성과",
-    "hero.headlinePost": "로 바꾸는 전략가 · 교육자",
-    "hero.subtitle": "에이아이테크(AITECH) 대표 · AI융합 교수 · 컨설턴트 · 작가",
-    "hero.cta1": "강연·자문 문의하기",
-    "hero.cta2": "대표 강연 주제 보기",
+    "hero.eyebrow": "AITECH · AI · DATA · AX",
+    "hero.headlinePre": "AI의 가능성을 ",
+    "hero.headlineHl": "현장의 확실한 성과",
+    "hero.headlinePost": "로 바꿉니다.",
+    "hero.cap1.title": "AX 전략 · 자문",
+    "hero.cap1.pre": "불확실한 변화를 ",
+    "hero.cap1.hl": "측정 가능한 비즈니스 로드맵",
+    "hero.cap1.post": "으로 바꿉니다.",
+    "hero.cap2.title": "임원 · 기업 AI 교육",
+    "hero.cap2.pre": "호기심에서 ",
+    "hero.cap2.hl": "확신 있는 현장 도입",
+    "hero.cap2.post": "까지 이끄는 실전형 프로그램.",
+    "hero.cap3.title": "AI 에이전트 · 바이브코딩",
+    "hero.cap3.pre": "내 업무에 맞춘 ",
+    "hero.cap3.hl": "AI 코파일럿 · 웹앱 · 자동화 워크플로",
+    "hero.cap3.post": "를 빠르게 구현.",
+    "hero.cap4.title": "응용 AI R&D · 프로토타입",
+    "hero.cap4.pre": "헬스케어 · 프롭테크 · 핀테크를 넘나드는 ",
+    "hero.cap4.hl": "융합연구에서 배포 가능한 MVP",
+    "hero.cap4.post": "까지.",
+    "hero.cta1": "프로젝트·협업 문의",
+    "hero.cta2": "AI Lab 둘러보기",
     "metrics.srTitle": "핵심 숫자와 자격",
     "m1.pre": "IT·PM 경력 ",
     "m1.hl": "20년 이상",
@@ -1066,8 +1130,8 @@ Thank you.</pre>
     "foot.address": "서울특별시 송파구 올림픽로34길 5-14"
   },
   "en": {
-    "meta.title": "EOM SOON HYUN · AITECH | Strategist & Educator Turning AI into Real-World Outcomes",
-    "meta.desc": "EOM SOON HYUN, CEO of AITECH — AI convergence professor, consultant, and author. Keynotes and advisory on enterprise-wide AX, PropTech AI, healthcare AI, AI assistants, and vibe coding.",
+    "meta.title": "AITECH | AI · DATA · AX — AI Belongs to Buckingham",
+    "meta.desc": "AITECH turns AI ambition into real-world execution — AX strategy & advisory, executive & enterprise AI education, AI agents & vibe coding, and applied AI R&D & prototyping.",
     "brand.aria": "AITECH home",
     "nav.aria": "Main menu",
     "lang.aria": "Select language",
@@ -1079,15 +1143,28 @@ Thank you.</pre>
     "nav.contact": "Contact",
     "nav.cta": "Speaking Inquiry",
     "nav.ctaShort": "Inquire",
-    "hero.eyebrow": "AI belongs to Buckingham · AI Convergence, Solved.",
-    "hero.name": "EOM SOON HYUN",
-    "hero.roman": "엄순현",
-    "hero.headlinePre": "A strategist & educator turning AI into ",
-    "hero.headlineHl": "real-world outcomes",
+    "hero.eyebrow": "AITECH · AI · DATA · AX",
+    "hero.headlinePre": "We turn AI ambition into ",
+    "hero.headlineHl": "real-world execution",
     "hero.headlinePost": ".",
-    "hero.subtitle": "CEO, AITECH · AI Convergence Professor · Consultant · Author",
-    "hero.cta1": "Request a Keynote or Advisory",
-    "hero.cta2": "Explore Keynote Topics",
+    "hero.cap1.title": "AX Strategy & Advisory",
+    "hero.cap1.pre": "From disruption to ",
+    "hero.cap1.hl": "measurable business roadmaps",
+    "hero.cap1.post": " across every industry.",
+    "hero.cap2.title": "Executive & Enterprise AI Education",
+    "hero.cap2.pre": "Practical programs moving teams from ",
+    "hero.cap2.hl": "curiosity to confident adoption",
+    "hero.cap2.post": ".",
+    "hero.cap3.title": "AI Agents & Vibe Coding",
+    "hero.cap3.pre": "Rapidly building ",
+    "hero.cap3.hl": "AI co-pilots, web apps, and automated workflows",
+    "hero.cap3.post": " tailored to you.",
+    "hero.cap4.title": "Applied AI R&D & Prototyping",
+    "hero.cap4.pre": "From ",
+    "hero.cap4.hl": "convergence research to deployable MVPs",
+    "hero.cap4.post": " in healthcare, PropTech, FinTech & beyond.",
+    "hero.cta1": "Partner with AITECH",
+    "hero.cta2": "Explore AI Lab",
     "metrics.srTitle": "Key credentials at a glance",
     "m1.pre": "IT · PM Experience ",
     "m1.hl": "20+ Years",

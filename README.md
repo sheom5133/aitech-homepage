@@ -20,7 +20,7 @@ GitHub Pages로 무료 호스팅되며, 단일 HTML 파일(`index.html`)로 완�
 
 ## 구성 (스크롤 순서)
 
-1. **Hero** — EOM SOON HYUN (EN 기본) / 엄순현 (KO), 소개 문구, 강연·자문 문의 버튼 + 버킹엄궁전 배경(진주빛 반투명 오버레이) + 유리질감 "The Four Promises" 영문 패널 (Dignity & Insight · Center & Synthesis · Trust & Dialogue · Approachable & Sharp)
+1. **Hero** — 좌측 유리질감 "The Four Promises" 패널(Dignity & Insight · Center & Synthesis · Trust & Dialogue · Approachable & Sharp) + 우측 **AITECH** 회사 역량·역할(AX Strategy & Advisory · Executive & Enterprise AI Education · AI Agents & Vibe Coding · Applied AI R&D & Prototyping) + `Partner with AITECH` / `Explore AI Lab` 버튼. EN 기본(필요 시 KO 전환 · KO에서는 `에이아이테크`), 버킹엄궁전 배경(진주빛 반투명 오버레이)
 2. **핵심 숫자 · 자격** (`#about`)
 3. **대표 강연 · 워크숍 주제** (`#topics`)
 4. **함께해 온 기관** (`#orgs`) — 2줄 무한 마퀴(티커): ① 공공·대기업·일본 금융·교육 경력 기관 25개(왼쪽으로 흐름) ② 아시아경제 교육센터 공모전·프로젝트 멘토링 발자취 9개(오른쪽으로 흐름, 더 담백하게). hover 시 정지, `prefers-reduced-motion` 시 정지·가로 스크롤
