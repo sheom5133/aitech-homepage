@@ -243,6 +243,9 @@
   .ci-val.small{font-size:16px;letter-spacing:-.01em}
   .ci-arrow{flex:none;color:var(--royal);opacity:.55;transition:transform .18s ease,opacity .18s ease}
   .contact-item:hover .ci-arrow{transform:translateX(3px);opacity:1}
+  .contact-item--static{cursor:default}
+  .contact-item--static:hover .ci-val{color:var(--ink)}
+  .ci-val.addr{font-size:14.5px;font-weight:700;line-height:1.55;letter-spacing:-.005em;overflow-wrap:anywhere}
   .copy-box{display:flex;flex-direction:column;padding:26px 26px 24px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
   .copy-title{font-size:19px;font-weight:800;letter-spacing:-.025em;word-break:keep-all}
   .copy-desc{margin-top:6px;font-size:14.5px;line-height:1.6;color:var(--muted);word-break:keep-all}
@@ -263,6 +266,7 @@
   .footer-dash{width:20px;height:3px;border-radius:2px;background:var(--sky)}
   .footer-brand strong{font-size:15px;font-weight:800;letter-spacing:.16em;color:#fff}
   .footer-copy{font-size:13.5px;color:rgba(255,255,255,.62)}
+  .footer-address{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.55)}
   .footer-links{display:flex;gap:22px;font-size:13.5px;font-weight:600}
   .footer-links a{color:rgba(255,255,255,.82);text-decoration:none}
   .footer-links a:hover{color:#fff}
@@ -855,6 +859,16 @@
             <svg class="ci-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
 
+          <div class="contact-item contact-item--static">
+            <span class="ci-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span class="ci-text">
+              <span class="ci-label" data-i18n="contact.officeLabel">OFFICE</span>
+              <span class="ci-val addr" data-i18n="contact.office">5-14 Olympic-ro 34-gil, Songpa-gu, Seoul, Republic of Korea</span>
+            </span>
+          </div>
+
           <a class="contact-item" href="https://sheom5133.github.io/eom-profile/" target="_blank" rel="noopener">
             <span class="ci-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
@@ -897,6 +911,7 @@ Thank you.</pre>
     <div class="footer-left">
       <span class="footer-brand"><span class="footer-dash" aria-hidden="true"></span><strong>AITECH</strong></span>
       <span class="footer-copy">© 2026 AITECH · EOM SOON HYUN</span>
+      <span class="footer-address" data-i18n="foot.address">5-14 Olympic-ro 34-gil, Songpa-gu, Seoul, Republic of Korea</span>
     </div>
     <div class="footer-links">
       <a href="https://sheom5133.github.io/eom-profile/" target="_blank" rel="noopener" data-i18n="foot.profile">Profile page</a>
@@ -1038,6 +1053,8 @@ Thank you.</pre>
     "book.up2": "키노트 하이라이트 — 준비 중",
     "contact.title": "강연 · 자문 · 협업 문의",
     "contact.lead": "기업 강연, 임원 워크숍, 대학 · 공공기관 교육, AX 자문에 대한 문의를 환영합니다.",
+    "contact.officeLabel": "사업장",
+    "contact.office": "서울특별시 송파구 올림픽로34길 5-14",
     "contact.templateTitle": "문의 문구 자동 작성",
     "contact.templateDesc": "아래 문구를 복사해 이메일에 붙여넣고 내용을 채워 보내 주세요.",
     "contact.copyBtn": "문의 이메일 문구 복사",
@@ -1045,7 +1062,8 @@ Thank you.</pre>
     "contact.toast": "문의 문구가 클립보드에 복사되었습니다.",
     "contact.template": "안녕하세요, 엄순현 대표님.\n강연·자문을 문의드립니다.\n\n· 기관/회사명:\n· 담당자 / 연락처:\n· 희망 주제 (예: 전 산업 AX 전략과 실행):\n· 일시 / 장소:\n· 대상 인원 / 대상:\n· 예산 범위:\n\n감사합니다.",
     "foot.profile": "프로필 페이지",
-    "foot.top": "맨 위로 ↑"
+    "foot.top": "맨 위로 ↑",
+    "foot.address": "서울특별시 송파구 올림픽로34길 5-14"
   },
   "en": {
     "meta.title": "EOM SOON HYUN · AITECH | Strategist & Educator Turning AI into Real-World Outcomes",
@@ -1174,6 +1192,8 @@ Thank you.</pre>
     "book.up2": "Keynote highlights — coming soon",
     "contact.title": "Speaking, Advisory & Partnership Inquiries",
     "contact.lead": "For corporate keynotes, executive workshops, university and public-sector programs, and AX advisory.",
+    "contact.officeLabel": "OFFICE",
+    "contact.office": "5-14 Olympic-ro 34-gil, Songpa-gu, Seoul, Republic of Korea",
     "contact.templateTitle": "One-tap Inquiry Template",
     "contact.templateDesc": "Copy the template, paste it into your email, and fill in the details.",
     "contact.copyBtn": "Copy Inquiry Email Template",
@@ -1181,7 +1201,8 @@ Thank you.</pre>
     "contact.toast": "Inquiry template copied to clipboard.",
     "contact.template": "Hello EOM SOON HYUN,\nI would like to inquire about a speaking engagement or advisory session.\n\n· Organization:\n· Contact person / phone:\n· Topic of interest (e.g., Enterprise-wide AX Strategy & Execution):\n· Date / location:\n· Audience size:\n· Budget range:\n\nThank you.",
     "foot.profile": "Profile page",
-    "foot.top": "Back to top ↑"
+    "foot.top": "Back to top ↑",
+    "foot.address": "5-14 Olympic-ro 34-gil, Songpa-gu, Seoul, Republic of Korea"
   }
 }
 </script>
