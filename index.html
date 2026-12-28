@@ -267,7 +267,7 @@
   .pain-label{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
   .pain-label::before{content:"";flex:none;width:14px;height:2px;border-radius:1px;background:var(--sky)}
   .pain-title{margin-top:10px;font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--ink);word-break:keep-all}
-  .pain-title::before{content:"→";margin-right:8px;color:var(--royal);font-weight:800}
+  .pain-arrow{margin-right:8px;color:var(--royal);font-weight:800}
   .pain-desc{margin-top:10px;font-size:15px;line-height:1.66;color:var(--muted);word-break:keep-all}
 
   .symptoms{margin-top:46px}
@@ -645,7 +645,7 @@
           <p class="pain-quote" data-i18n="ch1.quote">“We bought the tools—yet we don't know where to start.”</p>
           <div class="pain-divider" aria-hidden="true"></div>
           <span class="pain-label" data-i18n="challenges.voice">What we hear</span>
-          <h3 class="pain-title" data-i18n="ch1.title">No Prioritized Roadmap</h3>
+          <h3 class="pain-title"><span class="pain-arrow" aria-hidden="true">→</span><span data-i18n="ch1.title">No Prioritized Roadmap</span></h3>
           <p class="pain-desc" data-i18n="ch1.desc">Licenses are live, but no use case is ranked by value, feasibility, or risk.</p>
         </article>
 
@@ -654,7 +654,7 @@
           <p class="pain-quote" data-i18n="ch2.quote">“An agency built it—and our team can't touch or update it.”</p>
           <div class="pain-divider" aria-hidden="true"></div>
           <span class="pain-label" data-i18n="challenges.voice">What we hear</span>
-          <h3 class="pain-title" data-i18n="ch2.title">Vendor-Locked Black Box</h3>
+          <h3 class="pain-title"><span class="pain-arrow" aria-hidden="true">→</span><span data-i18n="ch2.title">Vendor-Locked Black Box</span></h3>
           <p class="pain-desc" data-i18n="ch2.desc">The pilot works, but the knowledge and ownership stayed outside your organization.</p>
         </article>
 
@@ -663,7 +663,7 @@
           <p class="pain-quote" data-i18n="ch3.quote">“Security blocks us from sending company data outside.”</p>
           <div class="pain-divider" aria-hidden="true"></div>
           <span class="pain-label" data-i18n="challenges.voice">What we hear</span>
-          <h3 class="pain-title" data-i18n="ch3.title">No Governance Architecture</h3>
+          <h3 class="pain-title"><span class="pain-arrow" aria-hidden="true">→</span><span data-i18n="ch3.title">No Governance Architecture</span></h3>
           <p class="pain-desc" data-i18n="ch3.desc">Data access, model boundaries, and approval flows were never designed in.</p>
         </article>
       </div>
@@ -924,7 +924,7 @@
   <section class="section orgs" id="orgs" aria-labelledby="orgs-title">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Organizations &amp; Collaboration</span>
+        <span class="kicker" data-i18n="orgs.kicker">Organizations &amp; Collaboration</span>
         <h2 class="sec-title" id="orgs-title" data-i18n="orgs.title">Organizations &amp; Collaborations</h2>
         <p class="sec-lead" data-i18n="orgs.lead">AI and AX education and advisory across public institutions, universities, and enterprises.</p>
       </div>
@@ -1037,7 +1037,7 @@
   <section class="section global" id="global" aria-labelledby="global-title">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Global Learning &amp; Collaboration</span>
+        <span class="kicker" data-i18n="g.kicker">Global Learning &amp; Collaboration</span>
         <h2 class="sec-title" id="global-title" data-i18n="g.title">Global Learning &amp; Collaboration</h2>
         <p class="sec-lead" data-i18n="g.lead">International certificate programs completed, and an open invitation for global collaboration.</p>
       </div>
@@ -1077,7 +1077,7 @@
   <section class="section research" id="research" aria-labelledby="research-title">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">AI Convergence Research</span>
+        <span class="kicker" data-i18n="research.kicker">AI Convergence Research</span>
         <h2 class="sec-title" id="research-title" data-i18n="research.title">AI Convergence Research &amp; Implementation</h2>
         <p class="sec-lead" data-i18n="research.lead">Five representative domains drawn from applied AI research and implementation projects (NeoFusion AX).</p>
       </div>
@@ -1185,7 +1185,7 @@
   <section class="section book" id="book" aria-labelledby="book-title">
     <div class="container">
       <div class="sec-head">
-        <span class="kicker">Book &amp; Thought Leadership</span>
+        <span class="kicker" data-i18n="book.kicker">Book &amp; Thought Leadership</span>
         <h2 class="sec-title" id="book-title" data-i18n="book.title">Book &amp; Thought Leadership</h2>
         <p class="sec-lead" data-i18n="book.lead">A co-authored book, with upcoming AI essays and keynote highlights to follow.</p>
       </div>
@@ -1639,7 +1639,11 @@ Thank you.</pre>
     "contact.subTitle": "연락처 · 오피스",
     "contact.phoneLabel": "전화",
     "contact.emailLabel": "이메일",
-    "contact.profileLabel": "프로필"
+    "contact.profileLabel": "프로필",
+    "orgs.kicker": "함께한 기관 · 협업",
+    "g.kicker": "글로벌 학습 · 협력",
+    "research.kicker": "AI 융합 연구",
+    "book.kicker": "책과 인사이트"
   },
   "en": {
     "meta.title": "AITECH | AI · DATA · AX — Global AI Transformation Consulting",
@@ -1887,7 +1891,11 @@ Thank you.</pre>
     "contact.subTitle": "Contact & Office",
     "contact.phoneLabel": "PHONE",
     "contact.emailLabel": "EMAIL",
-    "contact.profileLabel": "PROFILE"
+    "contact.profileLabel": "PROFILE",
+    "orgs.kicker": "Organizations & Collaboration",
+    "g.kicker": "Global Learning & Collaboration",
+    "research.kicker": "AI Convergence Research",
+    "book.kicker": "Book & Thought Leadership"
   }
 }
 </script>
@@ -2064,9 +2072,14 @@ Thank you.</pre>
       var top = sections[s].el.getBoundingClientRect().top + window.pageYOffset;
       if (top <= pos) { activeId = sections[s].id; }
     }
+    var contactSec = document.getElementById('contact');
+    if (contactSec) {
+      var ctop = contactSec.getBoundingClientRect().top + window.pageYOffset;
+      if (pos >= ctop) { activeId = ''; }
+    }
     var doc = document.documentElement;
     if (window.innerHeight + window.pageYOffset >= doc.scrollHeight - 4) {
-      activeId = sections[sections.length - 1].id;
+      activeId = '';
     }
     for (var t = 0; t < sections.length; t++) {
       if (sections[t].id === activeId) {
