@@ -22,9 +22,10 @@ GitHub Pages로 무료 호스팅되며, 단일 HTML 파일(`index.html`)로 완�
 2. **핵심 숫자 · 자격** (`#about`)
 3. **대표 강연 · 워크숍 주제** (`#topics`)
 4. **함께해 온 기관** (`#orgs`)
-5. **글로벌 학습 · 협력** (`#global`) — Johns Hopkins University, LSE 국제 자격 과정(수료 사실만 텍스트로 표기)
-6. **책과 인사이트** (`#book`)
-7. **강연 · 자문 · 협업 문의** (`#contact`) — 문의 문구 원클릭 복사
+5. **글로벌 학습 · 협력** (`#global`) — Johns Hopkins University (Whiting School of Engineering) 국제 자격 과정(수료 사실만 텍스트로 표기) + 협력 제안 문구
+6. **AI 융합논문 기반 연구 및 구현** (`#research`) — NeoFusion AX 기반 대표 연구·구현 사례 5개 유형(01~05): 생체신호·헬스케어 AI, 바이오·AI 신약 설계, LLM·하이퍼그래프 검색, 공간정보·도시·안전 분석, AI 에이전트·업무 자동화
+7. **책과 인사이트** (`#book`)
+8. **강연 · 자문 · 협업 문의** (`#contact`) — 문의 문구 원클릭 복사
 
 ## KO / EN 전환
 

@@ -151,8 +151,8 @@
 
   /* ---------- Global Learning & Collaboration ---------- */
   .global{background:var(--surface)}
-  .cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:46px}
-  .cert-card{position:relative;display:flex;gap:22px;padding:30px 30px 28px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:18px;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+  .cert-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:46px}
+  .cert-card{position:relative;display:flex;gap:22px;width:100%;max-width:880px;margin:0 auto;padding:32px 36px 30px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:18px;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
   .cert-card::before{content:"";position:absolute;top:0;bottom:0;left:0;width:4px;background:linear-gradient(180deg,#1D56C8,#29A3E1)}
   .cert-card:hover{transform:translateY(-3px);border-color:#BCD0F4;box-shadow:0 26px 50px -32px rgba(29,86,200,.4)}
   .cert-icon{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--royal-soft);color:var(--royal)}
@@ -171,8 +171,23 @@
   .invite-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.2em;line-height:1.4;color:var(--royal)}
   .invite-text{margin-top:8px;font-size:18px;font-weight:700;letter-spacing:-.02em;line-height:1.6;color:var(--ink);word-break:keep-all}
 
+  /* ---------- Research (AI Convergence) ---------- */
+  .research{background:#fff}
+  .research-list{margin-top:46px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 34px 70px -56px rgba(13,27,54,.45)}
+  .paper{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch;border-top:1px solid var(--line);transition:background .2s ease}
+  .paper:first-child{border-top:0}
+  .paper::before{content:"";position:absolute;top:0;bottom:0;left:0;width:4px;background:var(--royal);transform:scaleY(0);transform-origin:top;transition:transform .25s ease}
+  .paper:hover{background:var(--surface)}
+  .paper:hover::before{transform:scaleY(1)}
+  .paper-num{display:flex;align-items:center;justify-content:center;padding:26px 30px;border-right:1px solid var(--line);font-size:40px;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--royal)}
+  .paper-body{min-width:0;padding:26px 34px 24px 30px}
+  .paper-cat{display:inline-flex;align-items:center;padding:5px 13px;border-radius:999px;background:var(--royal-soft);color:var(--royal-dark);font-size:12.5px;font-weight:800;letter-spacing:-.01em;line-height:1.4}
+  .paper-title{margin-top:12px;font-size:clamp(18px,1.75vw,21px);font-weight:800;letter-spacing:-.025em;line-height:1.42;color:var(--ink);word-break:keep-all}
+  .paper-tags{display:flex;align-items:center;gap:9px;margin-top:12px;font-size:12.5px;font-weight:700;letter-spacing:.06em;line-height:1.5;color:#5A6A84}
+  .paper-tags::before{content:"";flex:none;width:14px;height:2px;border-radius:1px;background:var(--royal);opacity:.6}
+
   /* ---------- Book ---------- */
-  .book{background:#fff}
+  .book{background:#fff;border-top:1px solid var(--line)}
   .book-card{position:relative;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:44px;margin-top:46px;padding:48px 52px;overflow:hidden;border-radius:24px;color:#fff;background:linear-gradient(135deg,#0D1B36 0%,#10285A 55%,#15409A 100%);box-shadow:0 40px 80px -44px rgba(13,27,54,.7)}
   .book-card::before{content:"";position:absolute;top:-60px;right:-60px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(41,163,225,.35),rgba(41,163,225,0) 68%);pointer-events:none}
   .book-main{position:relative;display:flex;align-items:flex-start;gap:28px}
@@ -259,6 +274,8 @@
     .topic-grid{grid-template-columns:1fr}
     .topic-card{padding:26px 24px 22px}
     .cert-grid{grid-template-columns:1fr}
+    .paper-num{padding:22px 20px;font-size:32px}
+    .paper-body{padding:22px 22px 20px 22px}
   }
   @media (max-width:640px){
     .hero-inner{padding:36px 0 48px}
@@ -266,6 +283,11 @@
     .hero-cta .btn{flex:1 1 100%}
     .cert-card{padding:22px 20px;gap:16px}
     .cert-icon{width:44px;height:44px;border-radius:12px}
+    .paper-num{padding:18px 13px;font-size:26px}
+    .paper-body{padding:18px 18px 18px 16px}
+    .paper-cat{font-size:11.5px;padding:4px 11px}
+    .paper-title{font-size:17px;margin-top:10px}
+    .paper-tags{font-size:11.5px;margin-top:10px;flex-wrap:wrap}
     .cert-icon svg{width:22px;height:22px}
     .cert-program{font-size:20px}
     .global-invite{padding:20px 18px;gap:14px}
@@ -319,6 +341,7 @@
       <a href="#about" data-i18n="nav.about">소개</a>
       <a href="#topics" data-i18n="nav.topics">강연 주제</a>
       <a href="#orgs" data-i18n="nav.orgs">함께한 기관</a>
+      <a href="#research" data-i18n="nav.research">연구</a>
       <a href="#book" data-i18n="nav.book">도서</a>
       <a href="#contact" data-i18n="nav.contact">문의</a>
     </nav>
@@ -540,20 +563,6 @@
             </div>
           </div>
         </article>
-
-        <article class="cert-card">
-          <span class="cert-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
-          </span>
-          <div class="cert-body">
-            <span class="cert-label">INTERNATIONAL CERTIFICATE</span>
-            <p class="cert-school">LSE (London School of Economics)</p>
-            <h3 class="cert-program">Purpose-Driven Talent Design</h3>
-            <div class="cert-meta">
-              <span class="cert-chip">2026</span>
-            </div>
-          </div>
-        </article>
       </div>
 
       <div class="global-invite">
@@ -564,6 +573,64 @@
           <span class="invite-k">COLLABORATION INVITATION</span>
           <p class="invite-text" data-i18n="invite.text">글로벌 헬스케어 · AI · 비즈니스 전략 분야의 연구자, 실무자, 동료 수료생(Fellow Learners)과의 공동 프로젝트 · 세미나 · 교류를 환영합니다.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 4C. RESEARCH (AI CONVERGENCE) ===================== -->
+  <section class="section research" id="research" aria-labelledby="research-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">AI Convergence Research</span>
+        <h2 class="sec-title" id="research-title" data-i18n="research.title">AI 융합논문 기반 연구 및 구현</h2>
+        <p class="sec-lead" data-i18n="research.lead">실제 수행·지도한 AI 프로젝트 포트폴리오(NeoFusion AX) 기반 융합 연구·구현 사례 중 5개 대표 유형</p>
+      </div>
+
+      <div class="research-list">
+        <article class="paper">
+          <div class="paper-num" aria-hidden="true">01</div>
+          <div class="paper-body">
+            <span class="paper-cat" data-i18n="p1.cat">생체신호 · 헬스케어 AI</span>
+            <h3 class="paper-title" data-i18n="p1.title">생체신호 노이즈 정제 및 다중 CNN 앙상블 기반 3대 부정맥 조기 판독 모델 연구</h3>
+            <p class="paper-tags" data-i18n="p1.tags">ECG · SMOTE · Multi-CNN</p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-num" aria-hidden="true">02</div>
+          <div class="paper-body">
+            <span class="paper-cat" data-i18n="p2.cat">바이오 · AI 신약 설계</span>
+            <h3 class="paper-title" data-i18n="p2.title">구조 기반 AI 모델링을 활용한 바이러스 변이 내성 극복 신약 유도체 탐색 파이프라인 연구</h3>
+            <p class="paper-tags" data-i18n="p2.tags">AlphaFold3 · Docking · Molecular AI</p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-num" aria-hidden="true">03</div>
+          <div class="paper-body">
+            <span class="paper-cat" data-i18n="p3.cat">LLM · 하이퍼그래프 검색</span>
+            <h3 class="paper-title" data-i18n="p3.title">하이퍼그래프 RAG(Hyper-RAG) 기반 다제약물 병용 상호작용 근거 검색 및 위험 판정 프레임워크</h3>
+            <p class="paper-tags" data-i18n="p3.tags">Hyper-RAG · Knowledge Graph · LLM</p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-num" aria-hidden="true">04</div>
+          <div class="paper-body">
+            <span class="paper-cat" data-i18n="p4.cat">공간정보 · 도시·안전 분석</span>
+            <h3 class="paper-title" data-i18n="p4.title">생활인구·POI 공간 데이터 결합 및 핫스팟 군집 기반 도시 상권·재난안전 예측 연구</h3>
+            <p class="paper-tags" data-i18n="p4.tags">Geo-AI · HDBSCAN · Getis-Ord</p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-num" aria-hidden="true">05</div>
+          <div class="paper-body">
+            <span class="paper-cat" data-i18n="p5.cat">AI 에이전트 · 업무 자동화</span>
+            <h3 class="paper-title" data-i18n="p5.title">멀티사이트 RPA·LLM 에이전트 결합 기반 초개인화 채용 분석 및 일정 자동화 시스템 설계</h3>
+            <p class="paper-tags" data-i18n="p5.tags">RPA · LLM Agent · Workflow</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -704,6 +771,7 @@
     "nav.about": "소개",
     "nav.topics": "강연 주제",
     "nav.orgs": "함께한 기관",
+    "nav.research": "연구",
     "nav.book": "도서",
     "nav.contact": "문의",
     "nav.cta": "강연·자문 문의",
@@ -758,6 +826,23 @@
     "g1.hours": "60시간",
     "cert.verifyLabel": "검증코드",
     "invite.text": "글로벌 헬스케어 · AI · 비즈니스 전략 분야의 연구자, 실무자, 동료 수료생(Fellow Learners)과의 공동 프로젝트 · 세미나 · 교류를 환영합니다.",
+    "research.title": "AI 융합논문 기반 연구 및 구현",
+    "research.lead": "실제 수행·지도한 AI 프로젝트 포트폴리오(NeoFusion AX) 기반 융합 연구·구현 사례 중 5개 대표 유형",
+    "p1.cat": "생체신호 · 헬스케어 AI",
+    "p1.title": "생체신호 노이즈 정제 및 다중 CNN 앙상블 기반 3대 부정맥 조기 판독 모델 연구",
+    "p1.tags": "ECG · SMOTE · Multi-CNN",
+    "p2.cat": "바이오 · AI 신약 설계",
+    "p2.title": "구조 기반 AI 모델링을 활용한 바이러스 변이 내성 극복 신약 유도체 탐색 파이프라인 연구",
+    "p2.tags": "AlphaFold3 · Docking · Molecular AI",
+    "p3.cat": "LLM · 하이퍼그래프 검색",
+    "p3.title": "하이퍼그래프 RAG(Hyper-RAG) 기반 다제약물 병용 상호작용 근거 검색 및 위험 판정 프레임워크",
+    "p3.tags": "Hyper-RAG · Knowledge Graph · LLM",
+    "p4.cat": "공간정보 · 도시·안전 분석",
+    "p4.title": "생활인구·POI 공간 데이터 결합 및 핫스팟 군집 기반 도시 상권·재난안전 예측 연구",
+    "p4.tags": "Geo-AI · HDBSCAN · Getis-Ord",
+    "p5.cat": "AI 에이전트 · 업무 자동화",
+    "p5.title": "멀티사이트 RPA·LLM 에이전트 결합 기반 초개인화 채용 분석 및 일정 자동화 시스템 설계",
+    "p5.tags": "RPA · LLM Agent · Workflow",
     "book.title": "책과 인사이트",
     "book.lead": "저서와 함께, 향후 AI 에세이 · 키노트 하이라이트를 이어서 전합니다.",
     "book.badge": "공저 · PUBLISHED",
@@ -789,6 +874,7 @@
     "nav.about": "About",
     "nav.topics": "Topics",
     "nav.orgs": "Organizations",
+    "nav.research": "Research",
     "nav.book": "Book",
     "nav.contact": "Contact",
     "nav.cta": "Speaking Inquiry",
@@ -843,6 +929,23 @@
     "g1.hours": "60 hours",
     "cert.verifyLabel": "Verification code",
     "invite.text": "Open to joint projects, seminars, and knowledge exchange with researchers, practitioners, and fellow learners in global healthcare, AI, and business strategy.",
+    "research.title": "AI Convergence Research & Implementation",
+    "research.lead": "Five representative domains drawn from applied AI research and implementation projects (NeoFusion AX).",
+    "p1.cat": "Biosignal & Healthcare AI",
+    "p1.title": "Early Classification of Cardiac Arrhythmias via Biosignal Denoising and Multi-CNN Ensemble Learning",
+    "p1.tags": "ECG · SMOTE · Multi-CNN",
+    "p2.cat": "Bio & AI Drug Design",
+    "p2.title": "AI-Driven Design of Mutation-Resistant Antiviral Drug Derivatives Using Structure-Based Modeling",
+    "p2.tags": "AlphaFold3 · Docking · Molecular AI",
+    "p3.cat": "LLM & Hypergraph RAG",
+    "p3.title": "Hypergraph-RAG Framework for Evidence-Grounded Multi-Drug Interaction Risk Assessment",
+    "p3.tags": "Hyper-RAG · Knowledge Graph · LLM",
+    "p4.cat": "Geo-AI & Urban Analytics",
+    "p4.title": "Spatiotemporal Hotspot Detection for Urban Commerce and Safety Using Population-POI Data Fusion",
+    "p4.tags": "Geo-AI · HDBSCAN · Getis-Ord",
+    "p5.cat": "AI Agents & Automation",
+    "p5.title": "Hyper-Personalized Career Intelligence and Workflow Automation via Multi-Site RPA and LLM Agents",
+    "p5.tags": "RPA · LLM Agent · Workflow",
     "book.title": "Book & Thought Leadership",
     "book.lead": "A co-authored book, with upcoming AI essays and keynote highlights to follow.",
     "book.badge": "CO-AUTHORED · PUBLISHED",
