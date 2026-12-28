@@ -14,12 +14,13 @@ GitHub Pages로 무료 호스팅되며, 단일 HTML 파일(`index.html`)로 완�
 |---|---|
 | `index.html` | 홈페이지 본문 (KO/EN 한영 전환 · 반응형 · 접근성 대응, 단일 파일) |
 | `ax-rd-collage.jpg` | `#research` 대표 이미지 (5개 AI 융합연구 분야 콜라주, 1344×756) |
+| `buckingham-bg.jpg` | Hero 배경 — 국기 제거 본 버킹엄궁전 사진 (1600×717, q86) |
 | `.nojekyll` | GitHub Pages에서 Jekyll 처리 없이 정적 파일을 그대로 서빙 |
 | `README.md` | 이 문서 |
 
 ## 구성 (스크롤 순서)
 
-1. **Hero** — 엄순현 / EOM SOON HYUN, 소개 문구, 강연·자문 문의 버튼
+1. **Hero** — 엄순현 / EOM SOON HYUN, 소개 문구, 강연·자문 문의 버튼 + 버킹엄궁전 배경(진주빛 반투명 오버레이) + 유리질감 "The Four Promises" 영문 패널 (Dignity & Insight · Center & Synthesis · Trust & Dialogue · Approachable & Sharp)
 2. **핵심 숫자 · 자격** (`#about`)
 3. **대표 강연 · 워크숍 주제** (`#topics`)
 4. **함께해 온 기관** (`#orgs`) — 2줄 무한 마퀴(티커): ① 공공·대기업·일본 금융·교육 경력 기관 25개(왼쪽으로 흐름) ② 아시아경제 교육센터 공모전·프로젝트 멘토링 발자취 9개(오른쪽으로 흐름, 더 담백하게). hover 시 정지, `prefers-reduced-motion` 시 정지·가로 스크롤

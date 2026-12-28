@@ -6,6 +6,7 @@
 <title>엄순현 · 에이아이테크(AITECH) | AI를 현장 성과로 바꾸는 전략가 · 교육자</title>
 <meta name="description" content="에이아이테크(AITECH) 대표 엄순현 — AI융합 교수 · 컨설턴트 · 작가. 전 산업 AX 전략, K-풍수·프롭테크 AI, 의료·헬스케어 AI, AI 비서·바이브코딩 강연 및 자문.">
 <meta name="theme-color" content="#1D56C8">
+<link rel="preload" as="image" href="buckingham-bg.jpg">
 <link rel="preload" as="image" href="ax-rd-collage.jpg">
 <meta property="og:title" content="엄순현 · 에이아이테크(AITECH) — Executive Speaker & Author">
 <meta property="og:description" content="AI를 현장 성과로 바꾸는 전략가 · 교육자. 전 산업 AX 전략과 실행, K-풍수·글로벌 프롭테크 AI, 의료·헬스케어 AI 실무, AI 비서·바이브코딩 워크숍.">
@@ -72,8 +73,10 @@
   .btn-outline:hover{border-color:var(--royal);color:var(--royal)}
 
   /* ---------- Hero ---------- */
-  .hero{position:relative;overflow:hidden;background:radial-gradient(900px 440px at 88% -12%,rgba(41,163,225,.11),transparent 62%),radial-gradient(760px 400px at 0% 105%,rgba(29,86,200,.07),transparent 60%),#fff}
-  .hero-inner{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(340px,.88fr);align-items:center;gap:64px;padding:88px 0 96px}
+  .hero{position:relative;overflow:hidden;background:#F8F7F2}
+  .hero::before{content:"";position:absolute;inset:0;background:url("buckingham-bg.jpg") center 40%/cover no-repeat}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(250,249,245,.93) 0%,rgba(250,249,245,.84) 34%,rgba(244,248,255,.56) 64%,rgba(240,246,255,.44) 100%),linear-gradient(180deg,rgba(252,252,250,.4) 0%,rgba(252,252,250,0) 26%,rgba(255,255,255,.9) 93%,#fff 100%)}
+  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(390px,.94fr);align-items:center;gap:60px;padding:92px 0 104px}
   .eyebrow-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 13px;border:1px solid #CFE0FA;border-radius:999px;background:#F1F6FF;color:var(--royal-dark);font-size:13.5px;font-weight:700;line-height:1.4}
   .eyebrow-pill::before{content:"";flex:none;width:14px;height:3px;border-radius:2px;background:var(--royal)}
   .hero-name{margin-top:26px;font-size:clamp(56px,8.2vw,104px);font-weight:800;letter-spacing:-.045em;line-height:1.02;color:var(--ink)}
@@ -85,26 +88,17 @@
   .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 
   /* Executive ID card */
-  .id-card{display:grid;grid-template-columns:1fr 46px;width:100%;max-width:400px;margin-left:auto;border:1px solid #D8E4F6;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 34px 70px -34px rgba(13,27,54,.42),0 2px 6px rgba(13,27,54,.05)}
-  .id-main{grid-column:1;grid-row:1;padding:26px 20px 24px 28px}
-  .id-head{display:flex;align-items:flex-start;gap:9px}
-  .id-dash{width:20px;height:3px;border-radius:2px;background:var(--royal);margin-top:9px;flex:none}
-  .id-head strong{display:block;font-size:18px;font-weight:800;letter-spacing:.2em;line-height:1;color:var(--ink)}
-  .id-head small{display:block;margin-top:5px;font-size:9px;font-weight:700;letter-spacing:.3em;color:var(--muted)}
-  .id-name{margin-top:26px;font-size:44px;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--ink)}
-  .id-roman{display:inline-block;position:relative;margin-top:12px;padding-bottom:9px;font-size:11.5px;font-weight:700;letter-spacing:.24em;color:var(--royal)}
-  .id-roman::after{content:"";position:absolute;left:0;bottom:0;width:34px;height:3px;border-radius:2px;background:var(--royal)}
-  .id-role{margin-top:18px;font-size:16.5px;font-weight:800;letter-spacing:-.02em;line-height:1.35;word-break:keep-all}
-  .id-sub{margin-top:3px;font-size:13.5px;font-weight:600;color:var(--muted);word-break:keep-all}
-  .id-strip{grid-column:2;grid-row:1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(180deg,#3274E6 0%,#1D56C8 48%,#0F3C9E 100%)}
-  .id-strip::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background-image:radial-gradient(circle,rgba(255,255,255,.55) 1.3px,transparent 1.8px);background-size:17px 23px;opacity:.32}
-  .id-strip span{position:relative;writing-mode:vertical-rl;font-size:14px;font-weight:700;letter-spacing:.34em;color:rgba(255,255,255,.95)}
-  .id-contact{grid-column:1/-1;grid-row:2;padding:8px 28px 12px;background:var(--ink)}
-  .id-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 0;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.1)}
-  .id-row:last-child{border-bottom:0}
-  .id-row .k{flex:none;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:var(--sky)}
-  .id-row .v{font-size:15px;font-weight:600;letter-spacing:.005em;color:#fff;text-align:right;overflow-wrap:anywhere;transition:color .18s}
-  .id-row:hover .v{color:#8FD9FF}
+  /* Buckingham back-card promises — glassmorphic editorial panel */
+  .promises{position:relative;width:100%;max-width:470px;margin-left:auto;padding:28px 30px 24px;border:1px solid rgba(255,255,255,.9);border-radius:24px;background:linear-gradient(155deg,rgba(255,255,255,.8) 0%,rgba(255,255,255,.52) 55%,rgba(238,245,255,.4) 100%);box-shadow:0 36px 80px -38px rgba(13,27,54,.5),0 2px 10px rgba(13,27,54,.06),inset 0 1px 0 rgba(255,255,255,.95);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%)}
+  .promises::before{content:"";position:absolute;top:0;left:28px;right:28px;height:1px;background:linear-gradient(90deg,transparent,rgba(29,86,200,.5),transparent)}
+  .promises-kicker{display:flex;align-items:center;gap:9px;font-size:10px;font-weight:800;letter-spacing:.18em;line-height:1.5;color:var(--royal-dark)}
+  .promises-kicker::before{content:"";flex:none;width:16px;height:2px;border-radius:1px;background:var(--royal)}
+  .promise-list{list-style:none;margin:14px 0 0;padding:0}
+  .promise{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid rgba(29,86,200,.13)}
+  .promise:first-child{border-top:0;padding-top:2px}
+  .promise-num{font-size:12px;font-weight:800;letter-spacing:.1em;line-height:2;color:var(--royal)}
+  .promise-title{font-size:15.5px;font-weight:800;letter-spacing:-.005em;line-height:1.35;color:var(--ink)}
+  .promise-quote{margin-top:3px;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif KR","Nanum Myeongjo",serif;font-size:14.5px;font-style:italic;line-height:1.5;color:#31425E}
 
   /* ---------- Metrics ---------- */
   .metrics{padding:46px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
@@ -275,7 +269,7 @@
   /* ---------- Responsive ---------- */
   @media (max-width:1080px){
     .hero-inner{grid-template-columns:1fr;gap:40px;padding:56px 0 64px}
-    .id-card{margin-left:0;max-width:440px}
+    .promises{margin-left:0;max-width:560px}
     .book-card{grid-template-columns:1fr;gap:32px;padding:40px}
     .contact-card{grid-template-columns:1fr;gap:32px;padding:32px}
   }
@@ -302,6 +296,11 @@
   }
   @media (max-width:640px){
     .hero-inner{padding:36px 0 48px}
+    .promises{padding:22px 20px 18px;border-radius:20px}
+    .promises-kicker{font-size:9px;letter-spacing:.13em}
+    .promise{grid-template-columns:26px minmax(0,1fr);gap:10px;padding:11px 0}
+    .promise-title{font-size:14.5px}
+    .promise-quote{font-size:13.5px}
     .eyebrow-pill{font-size:12px;padding:7px 13px 7px 11px}
     .hero-cta .btn{flex:1 1 100%}
     .cert-card{padding:22px 20px;gap:16px}
@@ -346,9 +345,6 @@
     .nav{margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
     .brand-word strong{font-size:18px;letter-spacing:.18em}
     .brand-word small{letter-spacing:.28em}
-    .id-card{grid-template-columns:1fr 40px}
-    .id-main{padding:22px 16px 20px 22px}
-    .id-contact{padding:6px 22px 10px}
   }
 </style>
 </head>
@@ -407,35 +403,38 @@
           </div>
         </div>
 
-        <aside class="id-card" data-i18n-aria="hero.cardAria" aria-label="연락처 카드">
-          <div class="id-main">
-            <div class="id-head">
-              <span class="id-dash" aria-hidden="true"></span>
+        <aside class="promises" lang="en" aria-label="AI Belongs to Buckingham — The Four Promises">
+          <p class="promises-kicker">AI Belongs to Buckingham · The Four Promises</p>
+          <ol class="promise-list">
+            <li class="promise">
+              <span class="promise-num" aria-hidden="true">01</span>
               <div>
-                <strong>AITECH</strong>
-                <small>AI · DATA · AX</small>
+                <h2 class="promise-title">Dignity &amp; Insight</h2>
+                <p class="promise-quote">Royal-caliber insight, grounded answers — AI belongs to Buckingham.</p>
               </div>
-            </div>
-            <div class="id-name">엄순현</div>
-            <div class="id-roman">EOM SOON HYUN</div>
-            <div class="id-role" data-i18n="hero.cardRole">에이아이테크(AITECH) 대표</div>
-            <div class="id-sub" data-i18n="hero.cardSub">AI융합 교수 · 컨설턴트 · 작가</div>
-          </div>
-          <div class="id-strip" aria-hidden="true"><span>AITECH</span></div>
-          <div class="id-contact">
-            <a class="id-row" href="tel:01051337650">
-              <span class="k">TEL</span>
-              <span class="v">010-5133-7650</span>
-            </a>
-            <a class="id-row" href="mailto:sheom5133@gmail.com">
-              <span class="k">EMAIL</span>
-              <span class="v">sheom5133@gmail.com</span>
-            </a>
-            <a class="id-row" href="https://sheom5133.github.io/eom-profile/" target="_blank" rel="noopener">
-              <span class="k">PROFILE</span>
-              <span class="v">sheom5133.github.io/eom-profile</span>
-            </a>
-          </div>
+            </li>
+            <li class="promise">
+              <span class="promise-num" aria-hidden="true">02</span>
+              <div>
+                <h2 class="promise-title">Center &amp; Synthesis</h2>
+                <p class="promise-quote">Where every AI converges — clarity at the core, Buckingham.</p>
+              </div>
+            </li>
+            <li class="promise">
+              <span class="promise-num" aria-hidden="true">03</span>
+              <div>
+                <h2 class="promise-title">Trust &amp; Dialogue</h2>
+                <p class="promise-quote">Reading with poise, walking beside you — your AI bridge, Buckingham.</p>
+              </div>
+            </li>
+            <li class="promise">
+              <span class="promise-num" aria-hidden="true">04</span>
+              <div>
+                <h2 class="promise-title">Approachable &amp; Sharp</h2>
+                <p class="promise-quote">Complex AI, handled effortlessly — leave the worry to Buckingham.</p>
+              </div>
+            </li>
+          </ol>
         </aside>
       </div>
     </div>
@@ -932,9 +931,6 @@
     "hero.subtitle": "에이아이테크(AITECH) 대표 · AI융합 교수 · 컨설턴트 · 작가",
     "hero.cta1": "강연·자문 문의하기",
     "hero.cta2": "대표 강연 주제 보기",
-    "hero.cardAria": "연락처 카드",
-    "hero.cardRole": "에이아이테크(AITECH) 대표",
-    "hero.cardSub": "AI융합 교수 · 컨설턴트 · 작가",
     "metrics.srTitle": "핵심 숫자와 자격",
     "m1.pre": "IT·PM 경력 ",
     "m1.hl": "20년 이상",
@@ -1069,9 +1065,6 @@
     "hero.subtitle": "CEO, AITECH · AI Convergence Professor · Consultant · Author",
     "hero.cta1": "Request a Keynote or Advisory",
     "hero.cta2": "Explore Keynote Topics",
-    "hero.cardAria": "Contact card",
-    "hero.cardRole": "CEO, AITECH",
-    "hero.cardSub": "AI Convergence Professor · Consultant · Author",
     "metrics.srTitle": "Key credentials at a glance",
     "m1.pre": "IT · PM Experience ",
     "m1.hl": "20+ Years",
