@@ -33,13 +33,16 @@ GitHub Pages로 무료 호스팅되며, 단일 HTML 파일(`index.html`)로 완�
 
 ## 수정 · 재배포
 
-`index.html`을 고친 뒤 `main` 브랜치에 커밋·푸시하면 GitHub Pages가 자동으로 다시 빌드합니다.
+GitHub Pages는 **`gh-pages` 브랜치**(루트)에서 게시됩니다. 내용을 고친 뒤 `main`과 `gh-pages` 두 브랜치에 함께 커밋·푸시하면 GitHub Pages가 자동으로 다시 빌드합니다.
 
 ```bash
 git add index.html
 git commit -m "Update homepage content"
-git push origin main
+git branch -f gh-pages main
+git push origin main gh-pages
 ```
+
+> 참고: 저장소 **Settings → Pages**에서 Source를 `main` / `(root)`로 바꾸면 `main`만 푸시해도 됩니다.
 
 ## 사용자 도메인 연결 (나중에)
 
