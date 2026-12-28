@@ -6,6 +6,7 @@
 <title>엄순현 · 에이아이테크(AITECH) | AI를 현장 성과로 바꾸는 전략가 · 교육자</title>
 <meta name="description" content="에이아이테크(AITECH) 대표 엄순현 — AI융합 교수 · 컨설턴트 · 작가. 전 산업 AX 전략, K-풍수·프롭테크 AI, 의료·헬스케어 AI, AI 비서·바이브코딩 강연 및 자문.">
 <meta name="theme-color" content="#1D56C8">
+<link rel="preload" as="image" href="ax-rd-collage.jpg">
 <meta property="og:title" content="엄순현 · 에이아이테크(AITECH) — Executive Speaker & Author">
 <meta property="og:description" content="AI를 현장 성과로 바꾸는 전략가 · 교육자. 전 산업 AX 전략과 실행, K-풍수·글로벌 프롭테크 AI, 의료·헬스케어 AI 실무, AI 비서·바이브코딩 워크숍.">
 <meta property="og:type" content="website">
@@ -189,7 +190,9 @@
 
   /* ---------- Research (AI Convergence) ---------- */
   .research{background:#fff}
-  .research-list{margin-top:46px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 34px 70px -56px rgba(13,27,54,.45)}
+  .research-hero{margin-top:36px;overflow:hidden;border:1px solid #CFE0FA;border-radius:20px;background:#fff;box-shadow:0 40px 80px -50px rgba(29,86,200,.45),0 2px 8px rgba(13,27,54,.05)}
+  .research-hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+  .research-list{margin-top:24px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 34px 70px -56px rgba(13,27,54,.45)}
   .paper{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch;border-top:1px solid var(--line);transition:background .2s ease}
   .paper:first-child{border-top:0}
   .paper::before{content:"";position:absolute;top:0;bottom:0;left:0;width:4px;background:var(--royal);transform:scaleY(0);transform-origin:top;transition:transform .25s ease}
@@ -682,6 +685,10 @@
         <p class="sec-lead" data-i18n="research.lead">실제 수행·지도한 AI 프로젝트 포트폴리오(NeoFusion AX) 기반 융합 연구·구현 사례 중 5개 대표 유형</p>
       </div>
 
+      <figure class="research-hero">
+        <img src="ax-rd-collage.jpg" width="1344" height="756" loading="lazy" decoding="async" alt="AI 융합논문 연구 5개 분야 콜라주 — 심전도(ECG) 생체신호 판독, 단백질 구조 기반 신약 설계, 하이퍼그래프 지식 네트워크, 도시 공간 핫스팟 분석, AI 에이전트 업무 자동화 흐름" data-i18n-alt="research.imageAlt">
+      </figure>
+
       <div class="research-list">
         <article class="paper">
           <div class="paper-num" aria-hidden="true">01</div>
@@ -1003,6 +1010,7 @@
     "invite.text": "글로벌 헬스케어 · AI · 비즈니스 전략 분야의 연구자, 실무자, 동료 수료생(Fellow Learners)과의 공동 프로젝트 · 세미나 · 교류를 환영합니다.",
     "research.title": "AI 융합논문 기반 연구 및 구현",
     "research.lead": "실제 수행·지도한 AI 프로젝트 포트폴리오(NeoFusion AX) 기반 융합 연구·구현 사례 중 5개 대표 유형",
+    "research.imageAlt": "AI 융합논문 연구 5개 분야 콜라주 — 심전도(ECG) 생체신호 판독, 단백질 구조 기반 신약 설계, 하이퍼그래프 지식 네트워크, 도시 공간 핫스팟 분석, AI 에이전트 업무 자동화 흐름",
     "p1.cat": "생체신호 · 헬스케어 AI",
     "p1.title": "생체신호 노이즈 정제 및 다중 CNN 앙상블 기반 3대 부정맥 조기 판독 모델 연구",
     "p1.tags": "ECG · SMOTE · Multi-CNN",
@@ -1139,6 +1147,7 @@
     "invite.text": "Open to joint projects, seminars, and knowledge exchange with researchers, practitioners, and fellow learners in global healthcare, AI, and business strategy.",
     "research.title": "AI Convergence Research & Implementation",
     "research.lead": "Five representative domains drawn from applied AI research and implementation projects (NeoFusion AX).",
+    "research.imageAlt": "Collage of five AI convergence research domains — ECG biosignal analysis, structure-based drug design, hypergraph knowledge network, urban hotspot analytics, and AI agent workflow automation",
     "p1.cat": "Biosignal & Healthcare AI",
     "p1.title": "Early Classification of Cardiac Arrhythmias via Biosignal Denoising and Multi-CNN Ensemble Learning",
     "p1.tags": "ECG · SMOTE · Multi-CNN",
@@ -1256,6 +1265,14 @@
       var akey = ariaNodes[j].getAttribute('data-i18n-aria');
       if (DATA[lang] && typeof DATA[lang][akey] === 'string') {
         ariaNodes[j].setAttribute('aria-label', DATA[lang][akey]);
+      }
+    }
+
+    var altNodes = document.querySelectorAll('[data-i18n-alt]');
+    for (var a = 0; a < altNodes.length; a++) {
+      var altKey = altNodes[a].getAttribute('data-i18n-alt');
+      if (DATA[lang] && typeof DATA[lang][altKey] === 'string') {
+        altNodes[a].setAttribute('alt', DATA[lang][altKey]);
       }
     }
 

@@ -13,6 +13,7 @@ GitHub Pages로 무료 호스팅되며, 단일 HTML 파일(`index.html`)로 완�
 | 파일 | 설명 |
 |---|---|
 | `index.html` | 홈페이지 본문 (KO/EN 한영 전환 · 반응형 · 접근성 대응, 단일 파일) |
+| `ax-rd-collage.jpg` | `#research` 대표 이미지 (5개 AI 융합연구 분야 콜라주, 1344×756) |
 | `.nojekyll` | GitHub Pages에서 Jekyll 처리 없이 정적 파일을 그대로 서빙 |
 | `README.md` | 이 문서 |
 
