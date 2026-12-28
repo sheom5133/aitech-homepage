@@ -20,7 +20,7 @@ GitHub Pages로 무료 호스팅되며, 단일 HTML 파일(`index.html`)로 완�
 
 ## 구성 (스크롤 순서)
 
-1. **Hero** — 엄순현 / EOM SOON HYUN, 소개 문구, 강연·자문 문의 버튼 + 버킹엄궁전 배경(진주빛 반투명 오버레이) + 유리질감 "The Four Promises" 영문 패널 (Dignity & Insight · Center & Synthesis · Trust & Dialogue · Approachable & Sharp)
+1. **Hero** — EOM SOON HYUN (EN 기본) / 엄순현 (KO), 소개 문구, 강연·자문 문의 버튼 + 버킹엄궁전 배경(진주빛 반투명 오버레이) + 유리질감 "The Four Promises" 영문 패널 (Dignity & Insight · Center & Synthesis · Trust & Dialogue · Approachable & Sharp)
 2. **핵심 숫자 · 자격** (`#about`)
 3. **대표 강연 · 워크숍 주제** (`#topics`)
 4. **함께해 온 기관** (`#orgs`) — 2줄 무한 마퀴(티커): ① 공공·대기업·일본 금융·교육 경력 기관 25개(왼쪽으로 흐름) ② 아시아경제 교육센터 공모전·프로젝트 멘토링 발자취 9개(오른쪽으로 흐름, 더 담백하게). hover 시 정지, `prefers-reduced-motion` 시 정지·가로 스크롤
@@ -31,8 +31,8 @@ GitHub Pages로 무료 호스팅되며, 단일 HTML 파일(`index.html`)로 완�
 
 ## KO / EN 전환
 
-상단 `KO | EN` 토글을 누르면 전체 문구가 전환됩니다. 번역 문구는 `index.html` 안의
-`<script type="application/json" id="i18n-data">` 의 `ko` / `en` 키에 모여 있습니다.
+기본(첫 방문) 언어는 **English**입니다 (`<html lang="en">`, 정적 본문도 영문). 상단 `EN | KO` 토글을 누르면 전체 문구가 한국어로 전환됩니다. 번역 문구는 `index.html` 안의
+`<script type="application/json" id="i18n-data">` 의 `ko` / `en` 키에 모여 있습니다. 선택 언어는 `localStorage`(`aitech-site-lang-v2`)에 저장됩니다.
 
 ## 수정 · 재배포
 
