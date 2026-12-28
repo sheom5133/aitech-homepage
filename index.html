@@ -140,14 +140,30 @@
   .aud-label{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
   .aud-pill{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:var(--royal-soft);color:var(--royal-dark);font-size:13.5px;font-weight:700;line-height:1.4}
 
-  /* ---------- Organizations ---------- */
+  /* ---------- Organizations (two-row marquee) ---------- */
   .orgs{background:#fff}
-  .org-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:46px}
-  .org-card{grid-column:span 3;display:flex;align-items:stretch;gap:16px;padding:24px;background:#fff;border:1px solid var(--line);border-radius:16px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
-  .org-tick{flex:none;width:4px;border-radius:2px;background:var(--royal)}
-  .org-body strong{display:block;font-size:18px;font-weight:800;letter-spacing:-.025em;line-height:1.4;word-break:keep-all}
-  .org-body span{display:block;margin-top:6px;font-size:15px;line-height:1.55;color:var(--muted);word-break:keep-all}
-  .org-card:hover{transform:translateY(-2px);border-color:#B9CDF3;box-shadow:0 20px 40px -28px rgba(29,86,200,.4)}
+  .org-rows{margin-top:42px}
+  .org-row + .org-row{margin-top:30px}
+  .org-row-label{display:flex;align-items:center;gap:9px;margin-bottom:14px;font-size:12.5px;font-weight:800;letter-spacing:.08em;line-height:1.5;color:#4C5D78;word-break:keep-all}
+  .org-row-label::before{content:"";flex:none;width:16px;height:2px;border-radius:1px;background:var(--royal)}
+  .org-row--soft .org-row-label{color:#6A7A93;font-weight:700}
+  .org-row--soft .org-row-label::before{background:#9FB0C8}
+  .marquee{position:relative;overflow:hidden;padding:2px 0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+  .marquee-track{display:flex;width:max-content;will-change:transform}
+  .marquee-group{display:flex;align-items:center;gap:12px;flex:none;margin:0;padding:0 12px 0 0;list-style:none}
+  .marquee--left .marquee-track{animation:marquee-left 82s linear infinite}
+  .marquee--right .marquee-track{animation:marquee-right 48s linear infinite}
+  .marquee:hover .marquee-track,.marquee:focus-within .marquee-track{animation-play-state:paused}
+  @keyframes marquee-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @keyframes marquee-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+  .org-chip{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:16px;font-weight:700;letter-spacing:-.02em;line-height:1.3;color:#1E2E4A;white-space:nowrap}
+  .org-tag{flex:none;padding-right:9px;border-right:1px solid var(--line);font-size:10.5px;font-weight:800;letter-spacing:.05em;line-height:1.2;color:#7C8DA8}
+  .org-row--soft .org-chip{padding:9px 18px;border-color:transparent;background:var(--surface);font-size:14px;font-weight:600;color:#4E5F79}
+  .org-caption{margin-top:28px;font-size:13.5px;line-height:1.7;color:#6B7B93;text-align:center;word-break:keep-all}
+  @media (prefers-reduced-motion: reduce){
+    .marquee{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+    .marquee-group[aria-hidden="true"]{display:none}
+  }
 
   /* ---------- Global Learning & Collaboration ---------- */
   .global{background:var(--surface)}
@@ -185,6 +201,12 @@
   .paper-title{margin-top:12px;font-size:clamp(18px,1.75vw,21px);font-weight:800;letter-spacing:-.025em;line-height:1.42;color:var(--ink);word-break:keep-all}
   .paper-tags{display:flex;align-items:center;gap:9px;margin-top:12px;font-size:12.5px;font-weight:700;letter-spacing:.06em;line-height:1.5;color:#5A6A84}
   .paper-tags::before{content:"";flex:none;width:14px;height:2px;border-radius:1px;background:var(--royal);opacity:.6}
+  .archive-head{margin-top:34px}
+  .archive-label{display:flex;align-items:center;gap:9px;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;line-height:1.5;color:#6B7C96}
+  .archive-label::before{content:"";flex:none;width:14px;height:2px;border-radius:1px;background:var(--royal);opacity:.7}
+  .marquee--archive{margin-top:14px}
+  .archive-chip{display:inline-flex;align-items:center;padding:9px 19px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:13.5px;font-weight:700;letter-spacing:-.005em;line-height:1.4;color:#33445F;white-space:nowrap}
+  .archive-chip::before{content:"";flex:none;width:5px;height:5px;margin-right:9px;border-radius:50%;background:var(--royal);opacity:.55}
 
   /* ---------- Book ---------- */
   .book{background:#fff;border-top:1px solid var(--line)}
@@ -253,8 +275,6 @@
     .id-card{margin-left:0;max-width:440px}
     .book-card{grid-template-columns:1fr;gap:32px;padding:40px}
     .contact-card{grid-template-columns:1fr;gap:32px;padding:32px}
-    .org-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .org-card{grid-column:span 1}
   }
   @media (max-width:920px){
     .header-inner{flex-wrap:wrap;min-height:0;padding:12px 20px 0;gap:0}
@@ -304,8 +324,13 @@
     .ci-icon svg{width:19px;height:19px}
     .ci-val{font-size:16.5px}
     .ci-val.small{font-size:13.5px}
-    .org-grid{grid-template-columns:1fr}
-    .org-card:last-child{grid-column:span 1}
+    .org-row-label{font-size:11.5px;letter-spacing:.05em}
+    .org-chip{padding:9px 15px;font-size:14px;gap:7px}
+    .org-tag{font-size:9.5px;padding-right:7px}
+    .org-row--soft .org-chip{padding:8px 14px;font-size:12.5px}
+    .archive-label{font-size:10.5px;letter-spacing:.12em}
+    .archive-chip{padding:8px 15px;font-size:12.5px}
+    .org-caption{font-size:12.5px;text-align:left;margin-top:24px}
     .footer-inner{flex-direction:column;align-items:flex-start;gap:10px}
     .header-cta{padding:9px 13px;font-size:12.5px}
   }
@@ -503,36 +528,107 @@
         <h2 class="sec-title" id="orgs-title" data-i18n="orgs.title">함께해 온 기관</h2>
         <p class="sec-lead" data-i18n="orgs.lead">공공기관 · 대학 · 기업의 교육 현장에서 AI · AX 교육과 자문을 이어 왔습니다.</p>
       </div>
+    </div>
 
-      <div class="org-grid">
-        <div class="org-card">
-          <span class="org-tick" aria-hidden="true"></span>
-          <div class="org-body">
-            <strong data-i18n="o1.name">과학기술정보통신부 · 성균관대학교</strong>
-            <span data-i18n="o1.desc">軍 특화 AI 전문교육과정 · AI 융합 교육</span>
+    <div class="org-rows">
+      <div class="org-row">
+        <div class="container">
+          <p class="org-row-label" data-i18n="orgs.label1">함께 해 온 기관 · 경력 수행 영역 (공공 · 대기업 · 일본 금융 · 교육)</p>
+        </div>
+        <div class="marquee marquee--left">
+          <div class="marquee-track">
+            <ul class="marquee-group">
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c1.name">ETRI (한국전자통신연구원)</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c2.name">한국거래소(KRX)</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c3.name">코스콤</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c4.name">국토교통부</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c5.name">서울특별시</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c6.name">정부통합전산센터</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c7.name">삼성SDS</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c8.name">삼성그룹</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c9.name">삼성전자</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c10.name">KT</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c11.name">KTDS</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c12.name">삼성엔지니어링</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c13.name">현대엔지니어링</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c14.name">日本 I.N.T</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c15.name">미즈호은행</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c16.name">간사이 어반 은행</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c17.name">NEC</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c18.name">후지쯔</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c19.name">ORIX</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c20.name">이온(AEON)</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c21.name">중국 CALIS</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat4">교육·기관</span><span data-i18n="c22.name">과기정통부 · 성균관대학교</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat4">교육·기관</span><span data-i18n="c23.name">대한상공회의소 · KOSTA</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat4">교육·기관</span><span data-i18n="c24.name">아시아경제 교육센터</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat4">교육·기관</span><span data-i18n="c25.name">에이아이테크(AITECH)</span></li>
+            </ul>
+            <ul class="marquee-group" aria-hidden="true">
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c1.name">ETRI (한국전자통신연구원)</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c2.name">한국거래소(KRX)</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c3.name">코스콤</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c4.name">국토교통부</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c5.name">서울특별시</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat1">공공·연구</span><span data-i18n="c6.name">정부통합전산센터</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c7.name">삼성SDS</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c8.name">삼성그룹</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c9.name">삼성전자</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c10.name">KT</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c11.name">KTDS</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c12.name">삼성엔지니어링</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat2">대기업·IT</span><span data-i18n="c13.name">현대엔지니어링</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c14.name">日本 I.N.T</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c15.name">미즈호은행</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c16.name">간사이 어반 은행</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c17.name">NEC</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c18.name">후지쯔</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c19.name">ORIX</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c20.name">이온(AEON)</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat3">일본 금융·해외</span><span data-i18n="c21.name">중국 CALIS</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat4">교육·기관</span><span data-i18n="c22.name">과기정통부 · 성균관대학교</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat4">교육·기관</span><span data-i18n="c23.name">대한상공회의소 · KOSTA</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat4">교육·기관</span><span data-i18n="c24.name">아시아경제 교육센터</span></li>
+              <li class="org-chip"><span class="org-tag" data-i18n="orgs.cat4">교육·기관</span><span data-i18n="c25.name">에이아이테크(AITECH)</span></li>
+            </ul>
           </div>
         </div>
-        <div class="org-card">
-          <span class="org-tick" aria-hidden="true"></span>
-          <div class="org-body">
-            <strong data-i18n="o2.name">대한상공회의소 · KOSTA</strong>
-            <span data-i18n="o2.desc">AI·데이터 교육</span>
+      </div>
+
+      <div class="org-row org-row--soft">
+        <div class="container">
+          <p class="org-row-label" data-i18n="orgs.label2">아시아경제 교육센터 · 공모전 · 프로젝트 멘토링 발자취</p>
+        </div>
+        <div class="marquee marquee--right">
+          <div class="marquee-track">
+            <ul class="marquee-group">
+              <li class="org-chip"><span data-i18n="d1.name">아시아경제 교육센터 KDT</span></li>
+              <li class="org-chip"><span data-i18n="d2.name">디지털 헬스케어 AI 1~6기</span></li>
+              <li class="org-chip"><span data-i18n="d3.name">팀 프로젝트 27건 총괄 멘토</span></li>
+              <li class="org-chip"><span data-i18n="d4.name">교육생 만족도 4.8 / 5.0</span></li>
+              <li class="org-chip"><span data-i18n="d5.name">AI 공모전 · 해커톤 멘토링 20건+</span></li>
+              <li class="org-chip"><span data-i18n="d6.name">대상 수상 팀 배출</span></li>
+              <li class="org-chip"><span data-i18n="d7.name">최우수상 수상 팀 배출</span></li>
+              <li class="org-chip"><span data-i18n="d8.name">우수상 수상 팀 배출</span></li>
+              <li class="org-chip"><span data-i18n="d9.name">현업 실무형 AX 포트폴리오 지도</span></li>
+            </ul>
+            <ul class="marquee-group" aria-hidden="true">
+              <li class="org-chip"><span data-i18n="d1.name">아시아경제 교육센터 KDT</span></li>
+              <li class="org-chip"><span data-i18n="d2.name">디지털 헬스케어 AI 1~6기</span></li>
+              <li class="org-chip"><span data-i18n="d3.name">팀 프로젝트 27건 총괄 멘토</span></li>
+              <li class="org-chip"><span data-i18n="d4.name">교육생 만족도 4.8 / 5.0</span></li>
+              <li class="org-chip"><span data-i18n="d5.name">AI 공모전 · 해커톤 멘토링 20건+</span></li>
+              <li class="org-chip"><span data-i18n="d6.name">대상 수상 팀 배출</span></li>
+              <li class="org-chip"><span data-i18n="d7.name">최우수상 수상 팀 배출</span></li>
+              <li class="org-chip"><span data-i18n="d8.name">우수상 수상 팀 배출</span></li>
+              <li class="org-chip"><span data-i18n="d9.name">현업 실무형 AX 포트폴리오 지도</span></li>
+            </ul>
           </div>
         </div>
-        <div class="org-card">
-          <span class="org-tick" aria-hidden="true"></span>
-          <div class="org-body">
-            <strong data-i18n="o3.name">아시아경제 교육센터</strong>
-            <span data-i18n="o3.desc">교육 · 멘토링</span>
-          </div>
-        </div>
-        <div class="org-card">
-          <span class="org-tick" aria-hidden="true"></span>
-          <div class="org-body">
-            <strong data-i18n="o5.name">에이아이테크(AITECH)</strong>
-            <span data-i18n="o5.desc">AI·AX 교육 및 컨설팅</span>
-          </div>
-        </div>
+      </div>
+
+      <div class="container">
+        <p class="org-caption" data-i18n="orgs.caption">모든 성과는 참여하신 교육생·팀원·관계자분들과 함께 만든 결과입니다. (일부 주관 기관명은 확인 후 순차 업데이트)</p>
       </div>
     </div>
   </section>
@@ -631,6 +727,52 @@
             <p class="paper-tags" data-i18n="p5.tags">RPA · LLM Agent · Workflow</p>
           </div>
         </article>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="archive-head">
+        <p class="archive-label" lang="en">Applied Research Portfolio Archive · 16 Additional Projects</p>
+      </div>
+    </div>
+    <div class="marquee marquee--left marquee--archive" lang="en" aria-label="Applied Research Portfolio Archive — 16 additional projects">
+      <div class="marquee-track">
+        <ul class="marquee-group">
+            <li class="archive-chip">2SFCA Rehab Accessibility &amp; MILP Staffing DSS</li>
+            <li class="archive-chip">Boltz-2 EGFR Resistance Mutation Screening (T790M · C797S)</li>
+            <li class="archive-chip">Dysarthria Speech 3-Class Model (MFCC · CNN-BiLSTM)</li>
+            <li class="archive-chip">OECT Reservoir Computing Recipe Minimization</li>
+            <li class="archive-chip">Generative AI Music &amp; Video Pipeline (YouTube Trends)</li>
+            <li class="archive-chip">Stroke Risk Prediction (SMOTE · PCA · 11 ML/DL Models)</li>
+            <li class="archive-chip">De novo Protein Binder Design (RFdiffusion · ProteinMPNN)</li>
+            <li class="archive-chip">Sarcopenia &amp; MCI Dual-Task Exercise Recommendation</li>
+            <li class="archive-chip">Parkinson&#39;s 3D Brain MRI Early Diagnosis &amp; XAI</li>
+            <li class="archive-chip">Thyroid Multi-Class Ensemble Diagnosis Model</li>
+            <li class="archive-chip">Personalized Breath-Sound Early Warning Platform</li>
+            <li class="archive-chip">In Silico Food Allergen Epitope Prediction Agent</li>
+            <li class="archive-chip">Real-Time Brushing Motion Recognition (CNN-GRU)</li>
+            <li class="archive-chip">Smartphone IMU Gait &amp; Digital MoCA Senior Care</li>
+            <li class="archive-chip">Multimodal Parkinson&#39;s Differential Screening AI</li>
+            <li class="archive-chip">Hemodialysis Clinical Nutrition &amp; AI Recipe Engine</li>
+        </ul>
+        <ul class="marquee-group" aria-hidden="true">
+            <li class="archive-chip">2SFCA Rehab Accessibility &amp; MILP Staffing DSS</li>
+            <li class="archive-chip">Boltz-2 EGFR Resistance Mutation Screening (T790M · C797S)</li>
+            <li class="archive-chip">Dysarthria Speech 3-Class Model (MFCC · CNN-BiLSTM)</li>
+            <li class="archive-chip">OECT Reservoir Computing Recipe Minimization</li>
+            <li class="archive-chip">Generative AI Music &amp; Video Pipeline (YouTube Trends)</li>
+            <li class="archive-chip">Stroke Risk Prediction (SMOTE · PCA · 11 ML/DL Models)</li>
+            <li class="archive-chip">De novo Protein Binder Design (RFdiffusion · ProteinMPNN)</li>
+            <li class="archive-chip">Sarcopenia &amp; MCI Dual-Task Exercise Recommendation</li>
+            <li class="archive-chip">Parkinson&#39;s 3D Brain MRI Early Diagnosis &amp; XAI</li>
+            <li class="archive-chip">Thyroid Multi-Class Ensemble Diagnosis Model</li>
+            <li class="archive-chip">Personalized Breath-Sound Early Warning Platform</li>
+            <li class="archive-chip">In Silico Food Allergen Epitope Prediction Agent</li>
+            <li class="archive-chip">Real-Time Brushing Motion Recognition (CNN-GRU)</li>
+            <li class="archive-chip">Smartphone IMU Gait &amp; Digital MoCA Senior Care</li>
+            <li class="archive-chip">Multimodal Parkinson&#39;s Differential Screening AI</li>
+            <li class="archive-chip">Hemodialysis Clinical Nutrition &amp; AI Recipe Engine</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -813,14 +955,47 @@
     "t4.aud": "실무자",
     "orgs.title": "함께해 온 기관",
     "orgs.lead": "공공기관 · 대학 · 기업의 교육 현장에서 AI · AX 교육과 자문을 이어 왔습니다.",
-    "o1.name": "과학기술정보통신부 · 성균관대학교",
-    "o1.desc": "軍 특화 AI 전문교육과정 · AI 융합 교육",
-    "o2.name": "대한상공회의소 · KOSTA",
-    "o2.desc": "AI·데이터 교육",
-    "o3.name": "아시아경제 교육센터",
-    "o3.desc": "교육 · 멘토링",
-    "o5.name": "에이아이테크(AITECH)",
-    "o5.desc": "AI·AX 교육 및 컨설팅",
+    "orgs.label1": "함께 해 온 기관 · 경력 수행 영역 (공공 · 대기업 · 일본 금융 · 교육)",
+    "orgs.label2": "아시아경제 교육센터 · 공모전 · 프로젝트 멘토링 발자취",
+    "orgs.caption": "모든 성과는 참여하신 교육생·팀원·관계자분들과 함께 만든 결과입니다. (일부 주관 기관명은 확인 후 순차 업데이트)",
+    "orgs.cat1": "공공·연구",
+    "orgs.cat2": "대기업·IT",
+    "orgs.cat3": "일본 금융·해외",
+    "orgs.cat4": "교육·기관",
+    "c1.name": "ETRI (한국전자통신연구원)",
+    "c2.name": "한국거래소(KRX)",
+    "c3.name": "코스콤",
+    "c4.name": "국토교통부",
+    "c5.name": "서울특별시",
+    "c6.name": "정부통합전산센터",
+    "c7.name": "삼성SDS",
+    "c8.name": "삼성그룹",
+    "c9.name": "삼성전자",
+    "c10.name": "KT",
+    "c11.name": "KTDS",
+    "c12.name": "삼성엔지니어링",
+    "c13.name": "현대엔지니어링",
+    "c14.name": "日本 I.N.T",
+    "c15.name": "미즈호은행",
+    "c16.name": "간사이 어반 은행",
+    "c17.name": "NEC",
+    "c18.name": "후지쯔",
+    "c19.name": "ORIX",
+    "c20.name": "이온(AEON)",
+    "c21.name": "중국 CALIS",
+    "c22.name": "과기정통부 · 성균관대학교",
+    "c23.name": "대한상공회의소 · KOSTA",
+    "c24.name": "아시아경제 교육센터",
+    "c25.name": "에이아이테크(AITECH)",
+    "d1.name": "아시아경제 교육센터 KDT",
+    "d2.name": "디지털 헬스케어 AI 1~6기",
+    "d3.name": "팀 프로젝트 27건 총괄 멘토",
+    "d4.name": "교육생 만족도 4.8 / 5.0",
+    "d5.name": "AI 공모전 · 해커톤 멘토링 20건+",
+    "d6.name": "대상 수상 팀 배출",
+    "d7.name": "최우수상 수상 팀 배출",
+    "d8.name": "우수상 수상 팀 배출",
+    "d9.name": "현업 실무형 AX 포트폴리오 지도",
     "g.title": "글로벌 학습 · 협력",
     "g.lead": "해외 주요 기관의 국제 자격 과정 수료 내역과, 글로벌 협력을 위한 제안을 함께 소개합니다.",
     "g1.hours": "60시간",
@@ -916,14 +1091,47 @@
     "t4.aud": "Practitioners",
     "orgs.title": "Organizations & Collaborations",
     "orgs.lead": "AI and AX education and advisory across public institutions, universities, and enterprises.",
-    "o1.name": "Ministry of Science and ICT · Sungkyunkwan University",
-    "o1.desc": "Military-specialized AI program · AI convergence education",
-    "o2.name": "Korea Chamber of Commerce & Industry · KOSTA",
-    "o2.desc": "AI & data education",
-    "o3.name": "Asia Business Daily Education Center",
-    "o3.desc": "Education & mentoring",
-    "o5.name": "AITECH",
-    "o5.desc": "AI · AX education & consulting",
+    "orgs.label1": "Organizations & Career Domains — Public · Enterprise · Japan Financial · Education",
+    "orgs.label2": "Asia Business Daily Education Center · Competitions · Project Mentoring",
+    "orgs.caption": "Every milestone was built together with learners, teams, and partners.",
+    "orgs.cat1": "Public · Research",
+    "orgs.cat2": "Enterprise · IT",
+    "orgs.cat3": "Japan Finance · Global",
+    "orgs.cat4": "Education · Institutions",
+    "c1.name": "ETRI (Electronics and Telecommunications Research Institute)",
+    "c2.name": "Korea Exchange (KRX)",
+    "c3.name": "Koscom",
+    "c4.name": "Ministry of Land, Infrastructure and Transport",
+    "c5.name": "Seoul Metropolitan Government",
+    "c6.name": "Government Integrated Data Center",
+    "c7.name": "Samsung SDS",
+    "c8.name": "Samsung Group",
+    "c9.name": "Samsung Electronics",
+    "c10.name": "KT",
+    "c11.name": "KTDS",
+    "c12.name": "Samsung Engineering",
+    "c13.name": "Hyundai Engineering",
+    "c14.name": "I.N.T Co., Ltd. (Japan)",
+    "c15.name": "Mizuho Bank",
+    "c16.name": "Kansai Urban Banking",
+    "c17.name": "NEC",
+    "c18.name": "Fujitsu",
+    "c19.name": "ORIX",
+    "c20.name": "AEON",
+    "c21.name": "CALIS (China)",
+    "c22.name": "Ministry of Science and ICT · Sungkyunkwan University",
+    "c23.name": "Korea Chamber of Commerce & Industry · KOSTA",
+    "c24.name": "Asia Business Daily Education Center",
+    "c25.name": "AITECH",
+    "d1.name": "Asia Business Daily Education Center KDT",
+    "d2.name": "Digital Healthcare AI Cohorts 1–6",
+    "d3.name": "Lead Mentor for 27 Team Projects",
+    "d4.name": "Learner Satisfaction 4.8 / 5.0",
+    "d5.name": "AI Competitions & Hackathon Mentoring 20+",
+    "d6.name": "Teams Winning the Grand Prize",
+    "d7.name": "Teams Winning the Top Excellence Award",
+    "d8.name": "Teams Winning the Excellence Award",
+    "d9.name": "Mentoring Hands-on AX Portfolios for Industry Practice",
     "g.title": "Global Learning & Collaboration",
     "g.lead": "International certificate programs completed, and an open invitation for global collaboration.",
     "g1.hours": "60 hours",
