@@ -266,7 +266,7 @@
   .pain-divider{height:1px;margin:24px 0 18px;background:linear-gradient(90deg,var(--royal),rgba(41,163,225,.1));opacity:.4}
   .pain-label{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
   .pain-label::before{content:"";flex:none;width:14px;height:2px;border-radius:1px;background:var(--sky)}
-  .pain-title{margin-top:10px;font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--ink);word-break:keep-all}
+  .pain-title{margin-top:10px;min-height:2.6em;font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--ink);word-break:keep-all}
   .pain-arrow{margin-right:8px;color:var(--royal);font-weight:800}
   .pain-desc{margin-top:10px;font-size:15px;line-height:1.66;color:var(--muted);word-break:keep-all}
 
@@ -308,10 +308,10 @@
   .svc-num{font-size:14px;font-weight:800;letter-spacing:.14em;color:var(--royal)}
   .svc-title{margin-top:14px;font-size:23px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--ink);word-break:keep-all}
   .svc-desc{margin-top:10px;font-size:15.5px;line-height:1.66;color:var(--muted);word-break:keep-all}
-  .svc-list{display:grid;gap:9px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+  .svc-list{display:grid;gap:9px;margin-top:20px;margin-bottom:20px;padding-top:18px;border-top:1px solid var(--line)}
   .svc-list li{display:flex;align-items:flex-start;gap:10px;font-size:15px;font-weight:600;line-height:1.5;color:#24344F;word-break:keep-all}
   .svc-list li::before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:50%;background:var(--royal);box-shadow:0 0 0 4px rgba(29,86,200,.1)}
-  .svc-note{display:inline-flex;align-self:flex-start;margin-top:20px;padding:7px 12px;border-radius:10px;background:var(--royal-soft);color:var(--royal-dark);font-size:12.5px;font-weight:700;line-height:1.45}
+  .svc-note{display:inline-flex;align-self:flex-start;margin-top:auto;padding:7px 12px;border-radius:10px;background:var(--royal-soft);color:var(--royal-dark);font-size:12.5px;font-weight:700;line-height:1.45}
   .svc-band{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:28px;padding:22px 28px;border:1px solid #CFE0FA;border-radius:16px;background:linear-gradient(90deg,#F7FAFF,#EDF5FF);text-align:center}
   .svc-band svg{flex:none;width:22px;height:22px;color:var(--royal)}
   .svc-band p{font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.5;color:var(--ink);word-break:keep-all}
@@ -2071,6 +2071,11 @@ Thank you.</pre>
     for (var s = 0; s < sections.length; s++) {
       var top = sections[s].el.getBoundingClientRect().top + window.pageYOffset;
       if (top <= pos) { activeId = sections[s].id; }
+    }
+    var proofStart = document.getElementById('orgs');
+    if (proofStart) {
+      var ptop = proofStart.getBoundingClientRect().top + window.pageYOffset;
+      if (pos >= ptop && activeId === 'industries') { activeId = ''; }
     }
     var contactSec = document.getElementById('contact');
     if (contactSec) {
