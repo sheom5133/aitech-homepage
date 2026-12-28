@@ -143,8 +143,7 @@
   /* ---------- Organizations ---------- */
   .orgs{background:#fff}
   .org-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:46px}
-  .org-card{grid-column:span 2;display:flex;align-items:stretch;gap:16px;padding:24px;background:#fff;border:1px solid var(--line);border-radius:16px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
-  .org-card:nth-child(n+4){grid-column:span 3}
+  .org-card{grid-column:span 3;display:flex;align-items:stretch;gap:16px;padding:24px;background:#fff;border:1px solid var(--line);border-radius:16px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
   .org-tick{flex:none;width:4px;border-radius:2px;background:var(--royal)}
   .org-body strong{display:block;font-size:18px;font-weight:800;letter-spacing:-.025em;line-height:1.4;word-break:keep-all}
   .org-body span{display:block;margin-top:6px;font-size:15px;line-height:1.55;color:var(--muted);word-break:keep-all}
@@ -240,8 +239,7 @@
     .book-card{grid-template-columns:1fr;gap:32px;padding:40px}
     .contact-card{grid-template-columns:1fr;gap:32px;padding:32px}
     .org-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .org-card,.org-card:nth-child(n+4){grid-column:span 1}
-    .org-card:last-child{grid-column:span 2}
+    .org-card{grid-column:span 1}
   }
   @media (max-width:920px){
     .header-inner{flex-wrap:wrap;min-height:0;padding:12px 20px 0;gap:0}
@@ -508,13 +506,6 @@
         <div class="org-card">
           <span class="org-tick" aria-hidden="true"></span>
           <div class="org-body">
-            <strong data-i18n="o4.name">LS산전</strong>
-            <span data-i18n="o4.desc">임원 승진대상자 리더십 교육</span>
-          </div>
-        </div>
-        <div class="org-card">
-          <span class="org-tick" aria-hidden="true"></span>
-          <div class="org-body">
             <strong data-i18n="o5.name">에이아이테크(AITECH)</strong>
             <span data-i18n="o5.desc">AI·AX 교육 및 컨설팅</span>
           </div>
@@ -760,8 +751,6 @@
     "o2.desc": "AI·데이터 교육",
     "o3.name": "아시아경제 교육센터",
     "o3.desc": "교육 · 멘토링",
-    "o4.name": "LS산전",
-    "o4.desc": "임원 승진대상자 리더십 교육",
     "o5.name": "에이아이테크(AITECH)",
     "o5.desc": "AI·AX 교육 및 컨설팅",
     "g.title": "글로벌 학습 · 협력",
@@ -847,8 +836,6 @@
     "o2.desc": "AI & data education",
     "o3.name": "Asia Business Daily Education Center",
     "o3.desc": "Education & mentoring",
-    "o4.name": "LS ELECTRIC",
-    "o4.desc": "Leadership program for executive candidates",
     "o5.name": "AITECH",
     "o5.desc": "AI · AX education & consulting",
     "g.title": "Global Learning & Collaboration",
